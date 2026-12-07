@@ -11,7 +11,7 @@ export interface FormNotificationData {
 
 export const sendEmail = async (data: FormNotificationData) => {
   try {
-    const response = await fetch("/.netlify/functions/contact", {
+    const response = await fetch("/api/contact", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

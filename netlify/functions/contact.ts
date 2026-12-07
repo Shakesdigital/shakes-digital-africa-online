@@ -94,7 +94,7 @@ export const handler: Handler = async (event) => {
       };
     }
 
-    const apiKey = process.env.RESEND_API_KEY || 're_T9hzN7hf_Q2Yu9XW8fZrvwck9PNJuiogX';
+    const apiKey = process.env.RESEND_API_KEY;
 
     const subject =
       formType === 'newsletter'
