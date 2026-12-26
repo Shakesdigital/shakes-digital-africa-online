@@ -2,6 +2,8 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ArrowRight, Check } from "lucide-react";
+import WorkCard from "@/components/WorkCard";
+import { workProjects } from "@/data/workProjects";
 
 interface IndustryCardProps {
   image: string;
@@ -187,6 +189,21 @@ const Industries: React.FC = () => {
                 <IndustryCard key={index} {...industry} />
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* Selected work connected to the sectors above */}
+        <section className="bg-slate-50 py-20">
+          <div className="container-custom">
+            <div className="mb-10 max-w-3xl">
+              <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Projects in practice</p>
+              <h2 className="text-3xl font-bold text-shakes-blue-dark sm:text-4xl">Work shaped around the sector</h2>
+              <p className="mt-4 text-lg leading-relaxed text-slate-600">See how our digital application solutions support travel, community development, and growing enterprises. Each story connects the sector to a live project.</p>
+            </div>
+            <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
+              {workProjects.map((project) => <WorkCard key={project.slug} project={project} compact />)}
+            </div>
+            <div className="mt-9 text-center"><a href="/our-work" className="btn-outline inline-flex items-center gap-2">Explore all our work <ArrowRight className="h-4 w-4" /></a></div>
           </div>
         </section>
 

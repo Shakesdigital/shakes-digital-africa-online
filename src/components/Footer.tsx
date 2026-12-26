@@ -177,6 +177,15 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <Link
+                  to="/our-work"
+                  className="hover:text-shakes-teal transition-colors"
+                  onClick={() => handleNavClick("/our-work")}
+                >
+                  Our Work
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/contact"
                   className="hover:text-shakes-teal transition-colors"
                   onClick={() => handleNavClick("/contact")}

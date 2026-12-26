@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
@@ -40,6 +40,8 @@ import Education from "./pages/industries/Education";
 import SMEs from "./pages/industries/SMEs";
 import Healthcare from "./pages/industries/Healthcare";
 import TestConnection from "./pages/TestConnection";
+import OurWork from "./pages/OurWork";
+import WorkProject from "./pages/WorkProject";
 
 const queryClient = new QueryClient();
 
@@ -61,6 +63,9 @@ const App = () => (
           <Route path="/services/web-development" element={<WebDevelopmentService />} />
           <Route path="/services/mobile-app-development" element={<MobileAppDevelopment />} />
           <Route path="/industries" element={<Industries />} />
+          <Route path="/our-work" element={<OurWork />} />
+          <Route path="/our-work/:slug" element={<WorkProject />} />
+          <Route path="/portfolio" element={<Navigate to="/our-work" replace />} />
           <Route path="/industries/sustainable-tourism" element={<SustainableTourism />} />
           <Route path="/industries/renewable-energy" element={<RenewableEnergy />} />
           <Route path="/industries/agriculture" element={<Agriculture />} />

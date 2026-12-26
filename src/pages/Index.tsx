@@ -6,6 +6,7 @@ import CTA from "@/components/CTA";
 import { Search, Users, BarChart, ArrowRight, Code, Lightbulb } from "lucide-react";
 import Hero from "@/components/Hero";
 import SEOSchema from "@/components/SEOSchema";
+import WorkCarousel from "@/components/WorkCarousel";
 
 const Index: React.FC = () => {
   // FAQ Data for Schema and Display
@@ -156,6 +157,7 @@ const Index: React.FC = () => {
           </div>
         </section>
 
+        <WorkCarousel />
         <CTA />
       </main>
       <Footer />

@@ -67,6 +67,13 @@ const Navbar: React.FC = () => {
               Industries
             </Link>
             <Link
+              to="/our-work"
+              className="text-shakes-blue-dark hover:text-shakes-teal font-medium"
+              onClick={() => handleNavClick("/our-work")}
+            >
+              Our Work
+            </Link>
+            <Link
               to="/blog"
               className="text-shakes-blue-dark hover:text-shakes-teal font-medium"
               onClick={() => handleNavClick("/blog")}
@@ -126,6 +133,13 @@ const Navbar: React.FC = () => {
                 onClick={() => handleNavClick("/industries")}
               >
                 Industries
+              </Link>
+              <Link
+                to="/our-work"
+                className="text-shakes-blue-dark hover:text-shakes-teal font-medium px-4 py-2"
+                onClick={() => handleNavClick("/our-work")}
+              >
+                Our Work
               </Link>
               <Link
                 to="/blog"
