@@ -53,6 +53,19 @@ export const workProjects: WorkProject[] = [
     details: ["Safari itinerary browsing", "Local expertise and traveler stories", "Quote and planning pathways"]
   },
   {
+    slug: "trek-africa-guide",
+    name: "Trek Africa Guide",
+    category: "Travel guide platform",
+    sector: "Tourism & Hospitality",
+    image: "/work/trek-africa-guide.png",
+    alt: "Screenshot of Trek Africa Guide's homepage with its Explore Africa with context headline",
+    url: "https://trekafricaguide.com/",
+    summary: "An independent travel catalogue and planning companion for discovering destinations, attractions, activities, and stays across Africa.",
+    challenge: "Travelers need a clearer way to explore African destinations and compare the places and experiences that could shape a route.",
+    solution: "We brought regional and country guides, attractions, activities, accommodation, and practical travel insights into one discovery experience, with clear paths onward to booking partners.",
+    details: ["Destination and regional guides", "Attraction, activity, and stay discovery", "Travel insights for informed trip planning"]
+  },
+  {
     slug: "foscod",
     name: "Foundation for Sustainable Community-Based Development",
     category: "Development website",
