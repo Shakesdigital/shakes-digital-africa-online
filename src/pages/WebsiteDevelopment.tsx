@@ -244,7 +244,7 @@ const WebsiteDevelopment: React.FC = () => {
                   image: "https://randomuser.me/api/portraits/men/32.jpg"
                 }
               ].map((testimonial, index) => (
-                <Card key={index} className="border-t-4 border-shakes-blue p-8">
+                <Card key={index} className="p-8">
                   <CardContent className="p-0">
                     <p className="italic text-gray-600 mb-6">"{testimonial.quote}"</p>
                     <div className="flex items-center gap-4">

@@ -147,7 +147,7 @@ const BlogPost: React.FC = () => {
             </div>
 
             {post.excerpt && (
-              <div className="bg-gray-50 p-6 rounded-lg mb-8 border-l-4 border-shakes-teal">
+              <div className="bg-gray-50 p-6 rounded-lg mb-8">
                 <p className="text-xl text-gray-700 italic">
                   {post.excerpt}
                 </p>

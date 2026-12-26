@@ -10,7 +10,6 @@ interface ServiceCardProps {
   description: string;
   benefits: string[];
   imageUrl: string;
-  color: string;
   ctaText: string;
   serviceLink: string;
 }
@@ -20,14 +19,12 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
   description,
   benefits,
   imageUrl,
-  color,
   ctaText,
   serviceLink,
 }) => {
   return (
     <div
-      className="bg-white rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 border-t-4 overflow-hidden flex flex-col"
-      style={{ borderColor: color }}
+      className="bg-white rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col"
     >
       <img src={imageUrl} alt={title} className="w-full h-48 object-cover" />
       <div className="p-8 flex flex-col flex-grow">
@@ -74,7 +71,6 @@ const Services: React.FC = () => {
         "Secure, scalable web-based software that grows from one branch to multi-country operations",
       ],
       imageUrl: "/custom-software.png",
-      color: "#0D5C63",
       ctaText: "Start Your Software Project",
       serviceLink: "/services/custom-software",
     },
@@ -91,7 +87,6 @@ const Services: React.FC = () => {
         "SEO-optimized websites to help African businesses rank higher in search results",
       ],
       imageUrl: "/web-development-2.png",
-      color: "#1D70A2",
       ctaText: "Start Your Website Project",
       serviceLink: "/services/web-development",
     },
@@ -108,7 +103,6 @@ const Services: React.FC = () => {
         "Business management apps for inventory, CRM, sales tracking, and real-time analytics",
       ],
       imageUrl: "/mobile-app.png",
-      color: "#1DACA2",
       ctaText: "Start Your Mobile App Project",
       serviceLink: "/services/mobile-app-development",
     },
@@ -167,15 +161,15 @@ const Services: React.FC = () => {
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              <article className="bg-white p-7 rounded-lg shadow-sm border-t-4 border-shakes-teal">
+              <article className="bg-white p-7 rounded-lg shadow-sm">
                 <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">AI &amp; Workflow Automation</h3>
                 <p className="text-gray-600">Use AI-assisted tools and automation to reduce repetitive work, organize information, and help teams respond more consistently, with people guiding important decisions.</p>
               </article>
-              <article className="bg-white p-7 rounded-lg shadow-sm border-t-4 border-shakes-blue">
+              <article className="bg-white p-7 rounded-lg shadow-sm">
                 <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">System Integration</h3>
                 <p className="text-gray-600">Connect applications, payment services, data, and existing systems so information moves more reliably between teams and services.</p>
               </article>
-              <article className="bg-white p-7 rounded-lg shadow-sm border-t-4 border-shakes-orange">
+              <article className="bg-white p-7 rounded-lg shadow-sm">
                 <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">Digital Advisory</h3>
                 <p className="text-gray-600">Clarify the problem, map the people and processes involved, and choose a realistic digital approach before committing to a build.</p>
               </article>

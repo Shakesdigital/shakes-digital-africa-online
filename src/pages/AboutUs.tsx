@@ -75,24 +75,13 @@ const AboutUs: React.FC = () => {
 
         {/* Founder Story Section */}
         <section
-          className="relative overflow-hidden py-24"
+          className="py-24 bg-white"
           aria-labelledby="founder-story-heading"
-          style={{ background: "linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%)" }}
         >
-          <div
-            className="absolute inset-0 opacity-20 pointer-events-none"
-            aria-hidden="true"
-            style={{
-              backgroundImage:
-                "radial-gradient(circle at 10% 20%, rgba(13, 92, 99, 0.4) 1px, transparent 50px), radial-gradient(circle at 80% 30%, rgba(249, 168, 38, 0.35) 1px, transparent 55px), radial-gradient(circle at 40% 80%, rgba(93, 63, 211, 0.35) 1px, transparent 60px)"
-            }}
-          ></div>
-          <div className="container-custom relative z-10">
+          <div className="container-custom">
             <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center">
               <figure className="w-full lg:w-2/5 flex justify-center items-center">
                 <div className="relative max-w-md w-full">
-                  <div className="absolute -top-4 -left-4 w-24 h-24 bg-shakes-teal/20 rounded-full z-0"></div>
-                  <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-shakes-blue/20 rounded-full z-0"></div>
                   <img
                     src="/images/IMG_0122.jpeg"
                     alt="Portrait of Mugisa Dan Byenkya"
@@ -105,14 +94,14 @@ const AboutUs: React.FC = () => {
               <div className="w-full lg:w-3/5 text-gray-700">
                 <h2
                   id="founder-story-heading"
-                  className="text-base md:text-lg font-medium text-shakes-teal mb-6 flex flex-wrap items-center gap-2"
+                  className="text-base md:text-lg font-medium text-gray-900 mb-6 flex flex-wrap items-center gap-2"
                 >
                   Founder's Story
                   <span className="font-semibold text-gray-900">Mugisa Dan Byenkya</span>
                 </h2>
                 <div className="space-y-5 leading-relaxed">
                   <p>My journey is rooted in a deep passion for digital technology and firsthand exposure to Africa's business and development challenges. Growing up in Uganda, I witnessed how the lack of digital tools, including business software, websites, and mobile apps, held back economic growth and limited opportunities. As Programs Coordinator at the <a href="https://foscod.org/" target="_blank" rel="noopener noreferrer" className="text-shakes-teal hover:text-shakes-teal-dark underline font-semibold">Foundation for Sustainable Community Based Development</a>, I worked directly with communities and businesses facing these realities, which constantly led me to ask:</p>
-                  <blockquote className="bg-white/80 border-l-4 border-shakes-teal rounded-xl p-6 italic text-shakes-blue-dark shadow-sm">
+                  <blockquote className="bg-gray-50 rounded-xl p-6 italic text-gray-700">
                     How can useful digital applications help communities and organizations respond to the social, economic, and environmental challenges affecting opportunity and growth?
                   </blockquote>
                   <p>This question became my driving force and inspired me to found Shakes Digital Agency in late 2024. I believe technology is most useful when it responds to a clearly understood need. We build digital applications at the center of our work and can connect them with AI, automation, and other services as a challenge requires.</p>
