@@ -9,8 +9,8 @@ const Hero: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-shakes-blue-dark mb-6">
-              Digital & AI Solutions
-              <span className="text-shakes-teal"> for Africa's Real-World Challenges</span>
+              We Build Digital Application Solutions
+              <span className="text-shakes-teal"> to Solve Africa's Real-World Development Challenges</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-xl">
               We create practical digital application solutions for businesses, communities, and development organizations. From custom software and mobile apps to AI-enabled tools, automation, and connected systems, our work helps turn local challenges into lasting progress.

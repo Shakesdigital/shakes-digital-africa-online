@@ -36,7 +36,7 @@ const Index: React.FC = () => {
     <div className="min-h-screen flex flex-col">
       <SEOSchema
         type="Organization"
-        title="Digital & AI Solutions for Africa's Real-World Challenges | Shakes Digital"
+        title="We Build Digital Application Solutions to Solve Africa's Real-World Development Challenges | Shakes Digital"
         description="Shakes Digital builds purposeful software, websites, and mobile applications, with AI, automation, integrations, and digital advisory where they help solve social, economic, and environmental challenges."
         url="https://shakesdigital.com/"
         image="https://shakesdigital.com/hero-mobile-app.png"
