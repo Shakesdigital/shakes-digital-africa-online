@@ -15,10 +15,10 @@ const AboutUs: React.FC = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div className="animate-fade-in">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-shakes-blue-dark mb-6">
-                  Building Custom Software, Websites & Mobile Apps That Solve African Challenges
+                  Digital Application Solutions for People, Enterprise, and Communities
                 </h1>
                 <p className="text-lg md:text-xl text-gray-600 mb-8">
-                  We develop custom software, websites, and mobile applications designed to address real African Development Business Challenges, helping businesses automate operations, reach customers, and scale across the continent.
+                  Shakes Digital builds purposeful software, websites, and mobile applications, and brings in AI, automation, integrations, and digital advisory when they help solve the problem. We work across social, economic, and environmental development challenges affecting communities and growth.
                 </p>
               </div>
               <div className="lg:pl-10 animate-fade-in" style={{ animationDelay: "0.2s" }}>
@@ -57,14 +57,14 @@ const AboutUs: React.FC = () => {
                   <div>
                     <h3 className="text-2xl font-bold mb-4 text-shakes-blue-dark">Who We Are</h3>
                     <p className="text-gray-600 mb-4">
-                      Shakes Digital is a custom software, website, and mobile app development agency dedicated to solving African Development Business Challenges. We specialize in building powerful, user-friendly digital products that help African businesses establish their digital presence, acquire customers, automate operations, and expand into new markets, all designed for the realities of the African continent.
+                      Shakes Digital is a technology company focused on digital application solutions: individual tools designed to solve specific problems. We work with African businesses, communities, and development organizations, keeping local needs and realities at the center while using wider digital and AI capabilities where they add value.
                     </p>
                   </div>
 
                   <div>
                     <h3 className="text-2xl font-bold mb-4 text-shakes-teal">Our Central Goal</h3>
                     <p className="text-gray-600">
-                      To develop professionally built custom software, websites, and mobile applications that directly address African Development Business Challenges, from helping businesses go digital for the first time to automating workflows, enabling cross-border e-commerce, improving customer engagement, and driving operational efficiency across <a href="/industries" className="font-bold text-shakes-teal hover:text-shakes-teal-dark underline">7 key industries</a>.
+                      To design useful digital application solutions that help people and organizations address social, economic, and environmental challenges. Our work can support better access to services, stronger local enterprise, resilient livelihoods, and more sustainable use of resources across <a href="/industries" className="font-bold text-shakes-teal hover:text-shakes-teal-dark underline">the industries we serve</a>.
                     </p>
                   </div>
                 </div>
@@ -113,9 +113,9 @@ const AboutUs: React.FC = () => {
                 <div className="space-y-5 leading-relaxed">
                   <p>My journey is rooted in a deep passion for digital technology and firsthand exposure to Africa's business and development challenges. Growing up in Uganda, I witnessed how the lack of digital tools, including business software, websites, and mobile apps, held back economic growth and limited opportunities. As Programs Coordinator at the <a href="https://foscod.org/" target="_blank" rel="noopener noreferrer" className="text-shakes-teal hover:text-shakes-teal-dark underline font-semibold">Foundation for Sustainable Community Based Development</a>, I worked directly with communities and businesses facing these realities, which constantly led me to ask:</p>
                   <blockquote className="bg-white/80 border-l-4 border-shakes-teal rounded-xl p-6 italic text-shakes-blue-dark shadow-sm">
-                    How can professionally built software, websites, and mobile applications bridge these gaps, empowering African businesses to reach customers, grow revenue, and build sustainable operations?
+                    How can useful digital applications help communities and organizations respond to the social, economic, and environmental challenges affecting opportunity and growth?
                   </blockquote>
-                  <p>This question became my driving force and ultimately inspired me to found Shakes Digital Agency in late 2024. I am committed to developing custom software, websites, and mobile applications that solve the critical African Development Business Challenges affecting the continent's economic growth. Through our focused approach to digital product development, we address real problems that limit African businesses from thriving in the digital economy.</p>
+                  <p>This question became my driving force and inspired me to found Shakes Digital Agency in late 2024. I believe technology is most useful when it responds to a clearly understood need. We build digital applications at the center of our work and can connect them with AI, automation, and other services as a challenge requires.</p>
                   <p>My vision is to see every African business, from a market vendor in Kampala to a logistics company serving East Africa, equipped with the right digital product: a custom system, a professionally built website, or a mobile app that helps them compete, grow, and succeed. I look forward to building strategic partnerships, amplifying our impact through technology, and contributing to a digitally empowered Africa.</p>
                 </div>
                 <a
@@ -136,7 +136,7 @@ const AboutUs: React.FC = () => {
             <div className="text-center max-w-4xl mx-auto mb-16">
               <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Our Key Objectives</h2>
               <p className="text-lg text-gray-600">
-                Strategic objectives that guide every custom software platform, website, and mobile app we build:
+                We start with the people and the challenge, then choose the right digital application or service to support lasting progress.
               </p>
             </div>
 
@@ -146,7 +146,7 @@ const AboutUs: React.FC = () => {
                   <Search className="w-6 h-6 text-shakes-teal" />
                 </div>
                 <h4 className="text-lg font-bold mb-3 text-shakes-blue-dark">Research</h4>
-                <p className="text-gray-600 text-sm">Understand African Development Business Challenges and user needs to ensure every software platform, website, and app we build addresses real problems.</p>
+                <p className="text-gray-600 text-sm">Listen to communities and users, understand local conditions, and define the problem before choosing a technology.</p>
               </div>
 
               <div className="bg-white p-8 rounded-lg shadow-lg">
@@ -180,9 +180,9 @@ const AboutUs: React.FC = () => {
         <section className="py-20">
           <div className="container-custom">
             <div className="text-center max-w-4xl mx-auto mb-16">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Three Focused Services for Maximum Impact</h2>
+              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Three Core Application Services, One Wider Toolkit</h2>
               <p className="text-xl text-gray-700 leading-relaxed mb-8">
-                We focus on Custom Software Development, Website Development, and Mobile App Development, three practical digital product paths African businesses can use to solve challenges and grow.
+                Custom software, websites, and mobile apps remain our core application work. They can form part of a wider digital and AI solution shaped around each organization's goals.
               </p>
             </div>
 
@@ -239,7 +239,7 @@ const AboutUs: React.FC = () => {
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Our Impact Across Africa</h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-12">
-                Every custom software platform, website, and mobile app we build is rooted in deep research of African Development Business Challenges, designed for local users and conditions, and built to scale across markets.
+                We apply digital tools to challenges that affect opportunity, livelihoods, services, enterprise, and the environment, with solutions shaped for local users and conditions.
               </p>
             </div>
 
@@ -279,7 +279,7 @@ const AboutUs: React.FC = () => {
                 Ready to Build Your Software, Website, or Mobile App?
               </h2>
               <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-                Let's discuss how a professionally built custom software platform, website, or mobile application can help your African business solve its challenges and unlock growth.
+                Let's understand the challenge first, then decide whether an application or a wider digital and AI solution can help.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <a href="/contact" className="btn-primary inline-flex items-center gap-2">

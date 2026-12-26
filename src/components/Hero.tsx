@@ -9,11 +9,11 @@ const Hero: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-shakes-blue-dark mb-6">
-              Custom Software, Website & Mobile App Development
-              <span className="text-shakes-teal"> for African Businesses</span>
+              Digital & AI Solutions
+              <span className="text-shakes-teal"> for Africa's Real-World Challenges</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-xl">
-              We build powerful custom software, websites, and mobile applications designed to solve real African Development Business Challenges, helping businesses grow revenue, reach more customers, automate operations, and scale across the continent.
+              We create practical digital application solutions for businesses, communities, and development organizations. From custom software and mobile apps to AI-enabled tools, automation, and connected systems, our work helps turn local challenges into lasting progress.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="/services" className="btn-primary flex items-center gap-2">
@@ -39,9 +39,9 @@ const Hero: React.FC = () => {
 
         {/* Mission Highlight */}
         <div className="text-center mt-16 max-w-4xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-shakes-blue-dark mb-4">Building Digital Products That Solve African Challenges</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-shakes-blue-dark mb-4">Technology With a Clear Job to Do</h2>
           <p className="text-lg text-gray-700 leading-relaxed">
-            Africa's businesses face unique challenges, from limited digital presence and customer acquisition hurdles to operational inefficiency and market access barriers. We specialize in crafting custom software, websites, and mobile applications that directly address these challenges, empowering African entrepreneurs and organizations to thrive in the digital economy.
+            A digital application is one tool; a digital application solution is that tool designed around a specific need. We focus on the second: solutions shaped with the people who will use them, grounded in local realities, and contributing to stronger livelihoods, pathways out of poverty, inclusive growth, and healthier environments.
           </p>
         </div>
       </div>

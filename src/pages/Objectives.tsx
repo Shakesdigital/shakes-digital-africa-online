@@ -8,19 +8,19 @@ const Objectives: React.FC = () => {
     {
       icon: <Search className="w-8 h-8 text-shakes-teal" />,
       title: "Research and Identification",
-      description: "Conduct thorough research to identify African Development Business Challenges addressable through digital technology.",
+      description: "Listen to users and communities, understand local conditions, and identify where digital technology can help address a specific need.",
       color: "#1DACA2"
     },
     {
       icon: <Wrench className="w-8 h-8 text-shakes-blue" />,
       title: "Implementation of Solutions",
-      description: "Develop and implement digital tech solutions that directly address African Development Business Challenges, with a focus on revenue growth and operational efficiency.",
+      description: "Build and implement digital application solutions that support useful services, livelihoods, inclusive economic growth, and environmental care.",
       color: "#1D70A2"
     },
     {
       icon: <Users className="w-8 h-8 text-shakes-blue-light" />,
       title: "Business Partnerships",
-      description: "Collaborate and partner with local and international organizations in technology and African Development Business Challenges across Africa to mobilize resources and drive business growth.",
+      description: "Partner with organizations and communities to shape relevant digital solutions and mobilize the skills and resources needed to sustain them.",
       color: "#66B9DE"
     },
     {

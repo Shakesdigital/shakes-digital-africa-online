@@ -20,45 +20,45 @@ const About: React.FC = () => {
 
           <div>
             <h2 className="section-title">About Shakes Digital</h2>
-            <p className="text-lg font-medium mb-2 text-shakes-teal">Building Custom Software, Websites & Mobile Apps for Africa's Future</p>
+            <p className="text-lg font-medium mb-2 text-shakes-teal">Digital application solutions for inclusive and sustainable growth</p>
 
             <div className="space-y-6">
               <div>
                 <h3 className="text-xl font-bold mb-3 text-shakes-blue-dark">Founder's Story</h3>
                 <p className="text-gray-600 mb-4">
-                  I started Shakes Digital with a clear mission: to develop custom software, websites, and mobile applications that solve real African Development Business Challenges. During my time as Program Coordinator at FSD (now known as FOSCOD) in Uganda, one question kept echoing in my mind:
+                  I started Shakes Digital after working closely with communities and organizations in Uganda, where I saw how practical technology could widen access to opportunity. One question kept returning:
                 </p>
                 <p className="text-gray-600 mb-4 font-medium italic">
-                  "How can we build software, websites, and mobile apps that directly address the business and development challenges holding Africa's communities and enterprises back?"
+                  "How can digital applications help communities and enterprises respond to the social, economic, and environmental challenges that hold back their growth?"
                 </p>
                 <p className="text-gray-600 mb-4">
-                  This question inspired the creation of Shakes Digital. We develop custom software, websites, and mobile applications that directly tackle these challenges, helping African businesses establish their digital presence, reach more customers, automate operations, and scale across markets. Our goal is to leverage practical digital product development to meet African Development Business Challenges, creating pathways for growth, inclusion, and sustainability.
+                  That question inspired Shakes Digital. Our core is building digital application solutions: software, websites, and mobile apps designed to solve a defined problem. We also see room to bring in AI, automation, integrations, and digital advisory when they make the solution more useful. The measure is practical progress: better services, stronger livelihoods, more inclusive growth, and responsible care for the environment.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl font-bold mb-3 text-shakes-teal">Our Mission</h3>
                 <p className="text-gray-600">
-                  At Shakes Digital, we are dedicated to developing custom software, websites, and mobile applications that empower African businesses and development organizations. By focusing on these practical digital tools, we aim to help African enterprises establish digital presence, acquire customers, improve operations, and drive long-term sustainable growth across the continent.
+                  We design and deliver digital application solutions that help businesses, public-interest organizations, and communities address specific challenges. We stay grounded in useful software and applications while drawing on wider digital and AI capabilities where they can improve access, livelihoods, service delivery, environmental outcomes, and pathways out of poverty.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl font-bold mb-3 text-shakes-teal">Our Objectives</h3>
-                <p className="text-gray-600 mb-4">At Shakes Digital, our objectives drive every custom software, website, and mobile app project we undertake:</p>
+                <p className="text-gray-600 mb-4">Our objectives guide each digital application solution, from understanding the need to supporting useful results:</p>
                 <div className="space-y-3">
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-shakes-teal rounded-full mt-2 flex-shrink-0"></div>
                     <div>
                       <h4 className="font-semibold text-shakes-blue-dark mb-1">Research & Understanding</h4>
-                      <p className="text-gray-600 text-sm">Conduct thorough research to identify African Development Business Challenges that can be addressed through purpose-built websites and mobile applications.</p>
+                      <p className="text-gray-600 text-sm">Understand users, communities, and local conditions before selecting a practical digital approach.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-shakes-teal rounded-full mt-2 flex-shrink-0"></div>
                     <div>
                       <h4 className="font-semibold text-shakes-blue-dark mb-1">Software, Website & App Development</h4>
-                      <p className="text-gray-600 text-sm">Design and develop high-quality custom software, websites, and mobile applications tailored to solve specific African Development Business Challenges, from e-commerce and customer engagement to operations management and market expansion.</p>
+                      <p className="text-gray-600 text-sm">Build applications and connected services around specific needs, from access to markets and services to environmental information and operational tools.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
@@ -87,7 +87,7 @@ const About: React.FC = () => {
 
               <div className="mt-6">
                 <h3 className="text-xl font-bold mb-3 text-shakes-teal">Vision Statement</h3>
-                <p className="text-gray-600">We envision an Africa where every business and development organization has access to professionally built software, websites, and mobile applications that drive growth, solve challenges, and contribute to the continent's economic transformation.</p>
+                    <p className="text-gray-600">We envision communities and organizations using accessible, well-designed technology to expand opportunity, strengthen livelihoods, and support sustainable development.</p>
               </div>
 
               <div className="mt-6">
@@ -95,7 +95,7 @@ const About: React.FC = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <h4 className="font-semibold text-shakes-blue-dark mb-1">Innovation</h4>
-                    <p className="text-gray-600 text-sm">We use modern web and mobile technologies to build solutions that truly address African Development Business Challenges.</p>
+                    <p className="text-gray-600 text-sm">We choose useful technology for the problem and the people who will use it.</p>
                   </div>
                   <div>
                     <h4 className="font-semibold text-shakes-blue-dark mb-1">Impact-Driven</h4>

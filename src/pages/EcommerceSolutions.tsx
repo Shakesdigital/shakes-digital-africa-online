@@ -22,7 +22,7 @@ const EcommerceSolutions: React.FC = () => {
                 <Badge className="bg-shakes-orange text-white mb-4 px-3 py-1 text-sm">eCommerce for African Development</Badge>
                 <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">eCommerce Solutions Overcoming Africa's Market Access Challenges</h1>
                 <p className="text-xl opacity-90 mb-8">
-                  Custom eCommerce platforms specifically designed to address Africa's African Development Business Challenges, breaking down market access barriers, enabling financial inclusion through mobile money, empowering small businesses, and driving economic growth across the continent.
+                  Custom e-commerce platforms designed around local businesses and buyers, helping widen market access, support mobile money payments, and strengthen opportunities for inclusive economic growth.
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <Button className="bg-shakes-orange hover:bg-shakes-orange-light text-white py-3 px-8 text-lg">
@@ -134,7 +134,7 @@ const EcommerceSolutions: React.FC = () => {
             <div className="text-center mb-12">
               <h2 className="section-title">eCommerce Solutions Driving African Development Business Growth</h2>
               <p class="section-subtitle mx-auto">
-                From small-scale entrepreneurs overcoming poverty to large enterprises scaling across Africa, our platforms address unique African Development Business Challenges and market access challenges
+                From small enterprises building reliable livelihoods to larger organizations reaching new markets, our platforms are designed around practical needs and more inclusive participation in the digital economy.
               </p>
             </div>
 

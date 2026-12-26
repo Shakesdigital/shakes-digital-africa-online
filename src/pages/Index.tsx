@@ -11,16 +11,16 @@ const Index: React.FC = () => {
   // FAQ Data for Schema and Display
   const faqs = [
     {
-      question: "What custom software, website, and mobile app development services does Shakes Digital offer for African businesses?",
-      answer: "Shakes Digital specializes in three core services for African businesses: (1) Custom Software Development, including business systems, portals, dashboards, workflow automation, and integrations; (2) Website Development, including business websites, e-commerce platforms, landing pages, and content management systems optimized for African markets; (3) Mobile Application Development, including native and cross-platform iOS/Android apps with offline capabilities, mobile payment integration, and real-time analytics. All solutions are designed to address specific African Development Business Challenges."
+      question: "What digital application solutions does Shakes Digital offer?",
+      answer: "Our core work is custom software, websites, and mobile applications designed to solve specific problems. Depending on the need, a project can also include AI-enabled tools, automation, system integration, or digital advisory. We work with businesses, communities, and development organizations across Africa."
     },
     {
-      question: "Why should African businesses choose Shakes Digital for digital product development?",
-      answer: "Shakes Digital brings unique advantages for African businesses: (1) Deep understanding of African Development Business Challenges and development needs, (2) Mobile-first approach optimized for African connectivity realities, (3) Cost-effective solutions tailored to African budgets, (4) Expertise across 7 key African industries, (5) Research-driven development process ensuring locally relevant solutions, (6) Focus on solving real business problems, from customer acquisition to revenue growth, operational efficiency, and market expansion."
+      question: "How does Shakes Digital keep technology focused on community needs?",
+      answer: "We begin with the people, local conditions, and the challenge. Then we choose an appropriate digital application or service, shape it for real-world use, and aim for practical outcomes such as better access, stronger livelihoods, inclusive economic growth, and environmental care."
     },
     {
       question: "How does Shakes Digital approach website development for African businesses?",
-      answer: "Our website development process starts with deep research into your specific African Development Business Challenges. We build fast-loading, mobile-responsive websites that work reliably across African connectivity conditions. Whether it's an e-commerce platform for cross-border trade, a business portal for stakeholder collaboration, or a corporate website to establish your digital presence ,  we ensure every website is built to drive measurable business results."
+      answer: "Our website development process starts by understanding the people, goals, and conditions around your project. We build fast-loading, mobile-responsive websites suited to African connectivity realities, whether you need an online shop, a community resource, or a clear digital home for your organization."
     },
     {
       question: "What kind of mobile apps does Shakes Digital build for African markets?",
@@ -36,8 +36,8 @@ const Index: React.FC = () => {
     <div className="min-h-screen flex flex-col">
       <SEOSchema
         type="Organization"
-        title="Custom Software, Website & Mobile App Development for African Businesses | Shakes Digital Africa"
-        description="Africa's custom software, website, and mobile app development agency. We build powerful digital products that solve real African Development Business Challenges. Serving businesses across Uganda, Kenya, Tanzania, Rwanda."
+        title="Digital & AI Solutions for Africa's Real-World Challenges | Shakes Digital"
+        description="Shakes Digital builds purposeful software, websites, and mobile applications, with AI, automation, integrations, and digital advisory where they help solve social, economic, and environmental challenges."
         url="https://shakesdigital.com/"
         image="https://shakesdigital.com/hero-mobile-app.png"
         faq={faqs}
@@ -53,9 +53,9 @@ const Index: React.FC = () => {
         <section className="py-20 bg-gray-50">
           <div className="container-custom">
             <div className="text-center mb-16">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Our Three Core Services</h2>
+              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Digital Application Solutions at the Core</h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                We focus on what we do best: building custom software, websites, and mobile applications that solve real African Development Business Challenges.
+                Custom software, websites, and mobile apps are our core application work. They sit within a wider digital and AI toolkit, applied when it helps address the challenge in front of us.
               </p>
             </div>
 
@@ -114,7 +114,7 @@ const Index: React.FC = () => {
                   <Search className="w-10 h-10 text-shakes-teal" />
                 </div>
                 <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Research-Driven Development</h4>
-                <p className="text-gray-600">We study your specific African Development Business Challenges and market context to build websites and apps that truly fit your needs</p>
+                <p className="text-gray-600">We study the challenge, user needs, and local context so the application or service fits the people it is meant to help.</p>
               </div>
 
               <div className="text-center">
@@ -137,7 +137,7 @@ const Index: React.FC = () => {
             {/* Impact Overview */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
-                <h3 className="text-2xl font-bold text-shakes-blue-dark mb-6">Solving African Development Business Challenges Through Code</h3>
+                <h3 className="text-2xl font-bold text-shakes-blue-dark mb-6">Digital Tools for Inclusive, Sustainable Progress</h3>
                 <p className="text-lg text-gray-600 mb-8">
                   From helping a Kampala retailer launch their first e-commerce website to building a custom operations dashboard or a mobile app that connects rural farmers to urban markets, we partner with African businesses to understand their challenges and build the digital products that solve them. Every software platform, website, and mobile app we create is a tool for growth, impact, and economic transformation.
                 </p>

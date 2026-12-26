@@ -84,7 +84,7 @@ const Contact: React.FC = () => {
                 Reach out to Shakes Digital for custom digital web solutions for your business or community challenge
               </h1>
               <p className="text-lg md:text-xl text-gray-600 mb-8">
-                Explore Custom Software, Web Development, or Mobile Apps to address your African Development Business Challenges.
+                Tell us about the challenge. We can explore an application or a wider digital and AI approach that fits your goals.
               </p>
             </div>
             <div className="lg:pl-10 animate-fade-in" style={{ animationDelay: "0.2s" }}>
@@ -155,6 +155,9 @@ const Contact: React.FC = () => {
                     <option value="custom-software">Custom Software</option>
                     <option value="web-development">Web Development</option>
                     <option value="mobile-apps">Mobile Apps</option>
+                    <option value="ai-automation">AI &amp; Automation</option>
+                    <option value="systems-integration">System Integration</option>
+                    <option value="digital-consultancy">Digital Consultancy</option>
                   </select>
                 </div>
                 <div className="mb-6">
@@ -162,7 +165,7 @@ const Contact: React.FC = () => {
                   <Textarea
                     id="message"
                     name="message"
-                    placeholder="Describe your business challenge and how we can help with digital solutions"
+                    placeholder="Describe the challenge, who it affects, and what progress would look like"
                     className="w-full min-h-[150px]"
                     required
                   />

@@ -42,13 +42,13 @@ const SEOSchema: React.FC<SEOSchemaProps> = ({
       "height": 250
     },
     "image": "https://shakesdigital.com/hero-mobile-app.png",
-    "description": "Shakes Digital Africa specializes in custom software development, website development, and mobile application development for African businesses and development organizations. We build digital products that solve real African Development Business Challenges across 7 key industries.",
+    "description": "Shakes Digital builds digital application solutions for African businesses, communities, and development organizations, combining purposeful software, websites, and mobile apps with AI, automation, integrations, and digital services where they address real needs.",
     "founder": {
       "@type": "Person",
       "@id": "https://shakesdigital.com/#founder",
       "name": "Dan Mugisa Byenkya",
-      "jobTitle": "Founder & Digital Product Development Expert",
-      "description": "Expert in custom software, website, and mobile app development for African Development Business Challenges",
+      "jobTitle": "Founder, Shakes Digital",
+      "description": "Works on digital application solutions for African communities, businesses, and development organizations",
       "url": "https://shakesdigital.com/about-us"
     },
     "address": {
@@ -106,14 +106,15 @@ const SEOSchema: React.FC<SEOSchemaProps> = ({
       "Cross-platform Mobile Apps Africa",
       "Offline-capable Mobile Applications",
       "Mobile Payment Integration Africa",
-      "African Development Business Challenges",
-      "Digital Solutions for African SMEs"
+      "Digital application solutions for African communities",
+      "AI and automation for development",
+      "Digital inclusion and sustainable development"
     ],
     "offers": {
       "@type": "AggregateOffer",
       "availability": "https://schema.org/InStock",
       "priceCurrency": "USD",
-      "description": "Custom software development, website development, and mobile application development services for African businesses and development organizations. We build digital products that solve real African Development Business Challenges."
+      "description": "Purpose-built digital applications, software, websites, and mobile apps, with AI, automation, system integration, and digital advisory shaped around each organization's needs."
     },
     "sameAs": [
       "https://twitter.com/shakesdigital",

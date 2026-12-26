@@ -95,10 +95,10 @@ const Services: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="section-title">Our Services</h2>
           <p className="section-subtitle mx-auto">
-            We build custom software, websites, and mobile applications that help African businesses and development organizations solve their most pressing African Development Business Challenges.
+            Digital application solutions are the core of our work: purposeful software, websites, and mobile apps built around a real need. We can extend that work with AI, automation, system integration, and digital advisory when the challenge calls for it.
           </p>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">
-            Every digital product we build is researched, designed, and optimized for African business realities.
+            We work with businesses, community organizations, and development partners on social, economic, and environmental challenges across Africa.
           </p>
         </div>
 
@@ -110,7 +110,7 @@ const Services: React.FC = () => {
 
         <div className="text-center mt-16 max-w-3xl mx-auto">
           <p className="text-lg text-gray-600 mb-6">
-            Every project is customized to address your specific African Development Business Challenges. Contact us for a consultation tailored to your organization's needs.
+            Start with the challenge. Together, we can identify the right application or wider digital approach for your organization and the people it serves.
           </p>
           <a href="#contact" className="btn-primary">
             Request a Quote

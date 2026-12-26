@@ -8,9 +8,9 @@ const CTA = () => {
       {/* Our Approach Section */}
       <section className="py-20 bg-gray-50">
         <div className="container-custom text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-shakes-blue-dark">How We Build for Africa</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-shakes-blue-dark">How We Build for African Realities</h2>
           <p className="text-lg md:text-xl mb-8 max-w-3xl mx-auto text-gray-700">
-            Every custom software platform, website, and mobile app we develop follows a proven approach, grounded in understanding African Development Business Challenges and delivering products that create real impact.
+            Every project begins with people and the problem. We shape a practical application or digital service around local needs, then support it toward useful, lasting outcomes.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
             <div className="bg-white p-6 rounded-lg shadow-lg">
@@ -34,7 +34,7 @@ const CTA = () => {
         <div className="container-custom text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Build Your Software, Website, or Mobile App?</h2>
           <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto opacity-90">
-            Let's discuss how a professionally built custom software platform, website, or mobile application can help solve your African Development Business Challenges and drive growth.
+            Let's discuss how a digital application or wider digital and AI solution could support your organization and the communities it serves.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild className="bg-shakes-orange hover:bg-shakes-orange-light text-white py-3 px-8 text-lg">

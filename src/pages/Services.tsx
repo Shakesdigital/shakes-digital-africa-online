@@ -123,10 +123,10 @@ const Services: React.FC = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-shakes-blue-dark mb-6">
-                  Custom Software, Website & Mobile App Development for African Businesses
+                  Digital Application Solutions, Built for African Realities
                 </h1>
                 <p className="text-xl text-gray-600 mb-8">
-                  We build custom software, websites, and mobile applications that solve real African Development Business Challenges, from establishing a digital presence and reaching new customers to automating operations and scaling across markets.
+                  We turn specific challenges into useful digital tools for businesses, communities, and development organizations. Our work centers on custom software, websites, and mobile apps, with AI, automation, integrations, and digital advisory available where they serve the goal.
                 </p>
               </div>
               <div>
@@ -143,9 +143,9 @@ const Services: React.FC = () => {
         <section className="py-20">
           <div className="container-custom">
             <div className="text-center mb-16">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Three Focused Services, Maximum Impact</h2>
+              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Three Core Application Services, One Wider Toolkit</h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                We separate custom software development, website development, and mobile application development so every business can choose the exact digital product it needs to grow, automate, and serve customers better.
+                Custom software, websites, and mobile applications are practical ways to solve defined problems. They sit within a broader digital and AI toolkit that can support better services, inclusive livelihoods, local enterprise, and environmental stewardship.
               </p>
             </div>
 
@@ -159,10 +159,36 @@ const Services: React.FC = () => {
 
         <section className="py-20 bg-gray-50">
           <div className="container-custom">
+            <div className="max-w-3xl mx-auto text-center mb-12">
+              <p className="text-sm font-semibold uppercase tracking-widest text-shakes-teal mb-3">A wider digital toolkit</p>
+              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-5">When the challenge calls for more</h2>
+              <p className="text-lg text-gray-600">
+                Some goals need more than a standalone application. We can bring together digital advisory, AI-enabled workflows, and system integrations around the same practical purpose.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              <article className="bg-white p-7 rounded-lg shadow-sm border-t-4 border-shakes-teal">
+                <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">AI &amp; Workflow Automation</h3>
+                <p className="text-gray-600">Use AI-assisted tools and automation to reduce repetitive work, organize information, and help teams respond more consistently, with people guiding important decisions.</p>
+              </article>
+              <article className="bg-white p-7 rounded-lg shadow-sm border-t-4 border-shakes-blue">
+                <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">System Integration</h3>
+                <p className="text-gray-600">Connect applications, payment services, data, and existing systems so information moves more reliably between teams and services.</p>
+              </article>
+              <article className="bg-white p-7 rounded-lg shadow-sm border-t-4 border-shakes-orange">
+                <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">Digital Advisory</h3>
+                <p className="text-gray-600">Clarify the problem, map the people and processes involved, and choose a realistic digital approach before committing to a build.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="py-20 bg-gray-50">
+          <div className="container-custom">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Our Development Process</h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Every software platform, website, and mobile app we build follows a structured process rooted in understanding African Development Business Challenges and delivering solutions that make a real difference.
+                Every project starts by understanding the people, context, and problem. We then choose an appropriate digital application or service and shape it for real-world use.
               </p>
             </div>
 
@@ -191,7 +217,7 @@ const Services: React.FC = () => {
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Why African Businesses Choose Shakes Digital</h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8">
-                We do not just build software, websites, and apps. We build digital products that understand and solve African Development Business Challenges.
+                We keep the focus on useful outcomes: technology should fit people's needs, local conditions, and the change the work is meant to support.
               </p>
             </div>
 
@@ -221,7 +247,7 @@ const Services: React.FC = () => {
                 Ready to Build Your Software, Website, or Mobile App?
               </h2>
               <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-                Let's discuss how a professionally built custom software platform, website, or mobile application can help your African business overcome its challenges and reach its growth potential.
+                Let's discuss the challenge you want to solve and whether an application, AI-enabled workflow, integration, or another digital service is the right fit.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <a href="/contact" className="btn-primary inline-flex items-center gap-2">
