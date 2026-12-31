@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WorkCard from "@/components/WorkCard";
 import { workProjects } from "@/data/workProjects";
+import LandingCTA from "@/components/LandingCTA";
 
 const OurWork: React.FC = () => {
   const sectors = [...new Set(workProjects.map((project) => project.sector))];
@@ -55,20 +56,7 @@ const OurWork: React.FC = () => {
           </div>
         </section>
 
-        <section className="bg-slate-50 py-16 sm:py-20">
-          <div className="container-custom">
-            <div className="relative overflow-hidden rounded-3xl bg-shakes-blue-dark px-7 py-12 text-white sm:px-12 sm:py-16">
-              <div className="absolute -right-16 -top-20 h-64 w-64 rounded-full border border-white/10" aria-hidden="true" />
-              <div className="absolute -right-4 -top-8 h-40 w-40 rounded-full border border-teal-300/20" aria-hidden="true" />
-              <div className="relative max-w-3xl">
-                <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-teal-200">Your idea belongs here</p>
-                <h2 className="text-3xl font-bold leading-tight sm:text-5xl">Have a challenge you want to address?</h2>
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200">Share a challenge or early project idea. We can discuss whether a website, software, mobile application, or another digital approach may fit.</p>
-                <Link to="/contact" className="mt-8 inline-flex items-center gap-2 rounded-lg bg-shakes-orange px-6 py-4 font-bold text-white shadow-lg transition hover:bg-orange-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Start a project <ArrowUpRight className="h-5 w-5" /></Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <LandingCTA title="Have a challenge you want to address?" description="Share a challenge or early project idea. We can discuss whether a website, software, mobile application, or another digital approach may fit." />
       </main>
       <Footer />
     </div>

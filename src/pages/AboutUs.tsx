@@ -2,6 +2,7 @@ import React from "react";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import LandingCTA from "@/components/LandingCTA";
 import { ArrowRight } from "lucide-react";
 import { Search, Handshake, Coins, LineChart } from 'lucide-react';
 
@@ -88,10 +89,10 @@ const AboutUs: React.FC = () => {
               <div className="w-full text-gray-700 lg:w-3/5">
                 <h2 id="founder-story-heading" className="mb-6 text-3xl font-bold text-shakes-blue-dark">Founder's Story <span className="block text-xl font-semibold text-shakes-teal">Mugisa Dan Byenkya</span></h2>
                 <div className="space-y-5 leading-relaxed">
-                  <p>My interest in digital technology is connected to a question: how can useful applications support organizations and businesses working on social, economic, and environmental challenges in their communities?</p>
+                  <p>My journey is rooted in a deep passion for digital technology and firsthand exposure to Africa's business and development challenges. Growing up in Uganda, I witnessed how the lack of digital tools, including business software, websites, and mobile apps, held back economic growth and limited opportunities. As Programs Coordinator at the <a href="https://foscod.org/" target="_blank" rel="noopener noreferrer" className="text-shakes-teal hover:text-shakes-teal-dark underline font-semibold">Foundation for Sustainable Community Based Development</a>, I worked directly with communities and businesses facing these realities, which constantly led me to ask:</p>
                   <blockquote className="rounded-xl bg-gray-50 p-6 italic text-gray-700">How can useful digital applications help communities and organizations respond to the social, economic, and environmental challenges affecting opportunity and growth?</blockquote>
-                  <p>That question guides Shakes Digital. We build software, websites, e-commerce platforms, and mobile applications, and explore new digital ideas when existing options do not fit a need. The aim is to make technology locally relevant and useful to the work people are already doing.</p>
-                  <p>Digital tools can support this work, but they are only one part of inclusive and sustainable development.</p>
+                  <p>This question became my driving force and inspired me to found Shakes Digital Agency in late 2024. I believe technology is most useful when it responds to a clearly understood need. We build digital applications at the center of our work and can connect them with AI, automation, and other services as a challenge requires.</p>
+                  <p>My vision is to see every African business, from a market vendor in Kampala to a logistics company serving East Africa, equipped with the right digital product: a custom system, a professionally built website, or a mobile app that helps them compete, grow, and succeed. I look forward to building strategic partnerships, amplifying our impact through technology, and contributing to a digitally empowered Africa.</p>
                 </div>
                 <a href="/contact" className="btn-primary mt-8 inline-flex items-center gap-2">Discuss a challenge <ArrowRight className="h-5 w-5" /></a>
               </div>
@@ -208,26 +209,7 @@ const AboutUs: React.FC = () => {
         </section>
 
         {/* Call to Action */}
-        <section className="py-20">
-          <div className="container-custom">
-            <div className="text-center">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">
-                Have a challenge or project idea to discuss?
-              </h2>
-              <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-                Let's understand the challenge first, then decide whether an application or a wider digital and AI solution can help.
-              </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <a href="/contact" className="btn-primary inline-flex items-center gap-2">
-                  Partner with Us <ArrowRight className="h-5 w-5" />
-                </a>
-                <a href="/services" className="btn-outline">
-                  Explore Our Services
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
+        <LandingCTA title="Have a challenge you want to address?" description="Share a challenge or early project idea. We can discuss whether a website, software, mobile application, or another digital approach may fit." buttonLabel="Partner with us" />
       </main>
       <Footer />
     </div>

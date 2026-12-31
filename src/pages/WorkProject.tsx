@@ -5,6 +5,7 @@ import { Link, useParams } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getWorkProject, workProjects } from "@/data/workProjects";
+import LandingCTA from "@/components/LandingCTA";
 
 const WorkProjectPage: React.FC = () => {
   const { slug = "" } = useParams();
@@ -44,7 +45,7 @@ const WorkProjectPage: React.FC = () => {
             </div>
           </div>
         </section>
-        <section className="bg-shakes-blue-dark py-14 text-white"><div className="container-custom flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between"><div><p className="text-sm font-bold uppercase tracking-[0.18em] text-teal-200">Ready to begin?</p><h2 className="mt-2 text-3xl font-bold">Let’s shape your next useful digital solution.</h2></div><Link to="/contact" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-shakes-orange px-6 py-4 font-bold text-white hover:bg-orange-600">Start a project <ArrowRight className="h-5 w-5" /></Link></div></section>
+        <LandingCTA eyebrow="Ready to begin?" title="Let’s shape your next useful digital solution." description="Share a challenge or an idea taking shape, and we can discuss a suitable digital direction." />
         <section className="py-12"><div className="container-custom flex flex-wrap items-center justify-between gap-4"><p className="font-semibold text-slate-500">Next project: {nextProject.name}</p><Link to={`/our-work/${nextProject.slug}`} className="inline-flex items-center gap-2 font-bold text-shakes-blue-dark hover:text-shakes-teal">Explore next <ArrowRight className="h-4 w-4" /></Link></div></section>
       </main>
       <Footer />

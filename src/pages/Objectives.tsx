@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import LandingCTA from "@/components/LandingCTA";
 import { Search, Wrench, Users, GraduationCap, TrendingUp, BarChart, Shield, Target } from "lucide-react";
 
 const Objectives: React.FC = () => {
@@ -114,26 +115,7 @@ const Objectives: React.FC = () => {
         </section>
 
         {/* Call to Action */}
-        <section className="py-20">
-          <div className="container-custom">
-            <div className="text-center">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">
-                Ready to Partner with Us?
-              </h2>
-              <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-                Join us in creating digital solutions that empower African businesses and drive meaningful growth across the continent.
-              </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <a href="/contact" className="btn-primary">
-                  Partner with Us
-                </a>
-                <a href="/#services" className="btn-outline">
-                  Explore Our Services
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
+        <LandingCTA title="Have a challenge or project idea to discuss?" description="Share what you are working on, whether you have a defined project or are still exploring an idea." buttonLabel="Partner with us" />
       </main>
       <Footer />
     </div>
