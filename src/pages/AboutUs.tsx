@@ -75,17 +75,26 @@ const AboutUs: React.FC = () => {
           </div>
         </section>
 
-        {/* Purpose section */}
-        <section className="py-20 bg-white" aria-labelledby="purpose-heading">
-          <div className="container-custom grid gap-10 lg:grid-cols-2 lg:items-center">
-            <div>
-              <h2 id="purpose-heading" className="text-3xl font-bold text-shakes-blue-dark">Digital ideas shaped around real needs</h2>
-              <p className="mt-5 leading-relaxed text-gray-600">Some organizations need a better website, business system, or mobile application. In other cases, existing tools may not fit the need, and a new digital application idea may be worth exploring.</p>
-              <p className="mt-4 leading-relaxed text-gray-600">The aim is to support organizations working on social, economic, and environmental challenges with locally relevant digital solutions. Technology is one part of that wider work.</p>
-            </div>
-            <div className="rounded-2xl bg-gray-50 p-8 sm:p-10">
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Our perspective</p>
-              <blockquote className="mt-4 text-xl font-medium leading-relaxed text-shakes-blue-dark">“We design and build locally relevant digital applications and solutions, and develop new digital ideas where needed, to support work toward more inclusive, sustainable development across Africa.”</blockquote>
+        {/* Founder story */}
+        <section className="py-24 bg-white" aria-labelledby="founder-story-heading">
+          <div className="container-custom">
+            <div className="flex flex-col items-center gap-10 lg:flex-row lg:gap-16">
+              <figure className="flex w-full justify-center lg:w-2/5">
+                <div className="max-w-md w-full">
+                  <img src="/images/IMG_0122.jpeg" alt="Mugisa Dan Byenkya, founder of Shakes Digital" loading="lazy" className="relative z-10 w-full rounded-lg object-cover shadow-xl" />
+                  <figcaption className="sr-only">Mugisa Dan Byenkya, Founder of Shakes Digital</figcaption>
+                </div>
+              </figure>
+              <div className="w-full text-gray-700 lg:w-3/5">
+                <h2 id="founder-story-heading" className="mb-6 text-3xl font-bold text-shakes-blue-dark">Founder's Story <span className="block text-xl font-semibold text-shakes-teal">Mugisa Dan Byenkya</span></h2>
+                <div className="space-y-5 leading-relaxed">
+                  <p>My interest in digital technology is connected to a question: how can useful applications support organizations and businesses working on social, economic, and environmental challenges in their communities?</p>
+                  <blockquote className="rounded-xl bg-gray-50 p-6 italic text-gray-700">How can useful digital applications help communities and organizations respond to the social, economic, and environmental challenges affecting opportunity and growth?</blockquote>
+                  <p>That question guides Shakes Digital. We build software, websites, e-commerce platforms, and mobile applications, and explore new digital ideas when existing options do not fit a need. The aim is to make technology locally relevant and useful to the work people are already doing.</p>
+                  <p>Digital tools can support this work, but they are only one part of inclusive and sustainable development.</p>
+                </div>
+                <a href="/contact" className="btn-primary mt-8 inline-flex items-center gap-2">Discuss a challenge <ArrowRight className="h-5 w-5" /></a>
+              </div>
             </div>
           </div>
         </section>
