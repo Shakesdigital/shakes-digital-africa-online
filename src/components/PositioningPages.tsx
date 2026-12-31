@@ -1,0 +1,104 @@
+import React from "react";
+import { Helmet } from "react-helmet-async";
+import { ArrowRight, Check } from "lucide-react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { Link } from "react-router-dom";
+import { workProjects } from "@/data/workProjects";
+
+type ServicePageContent = {
+  title: string;
+  intro: string;
+  description: string;
+  useCases: string[];
+  options: string[];
+  image: string;
+  imageAlt: string;
+};
+
+export const ServiceLandingPage: React.FC<{ content: ServicePageContent }> = ({ content }) => (
+  <div className="min-h-screen flex flex-col bg-white">
+    <Helmet>
+      <title>{content.title} | Shakes Digital</title>
+      <meta name="description" content={content.description} />
+    </Helmet>
+    <Navbar />
+    <main className="flex-grow">
+      <section className="bg-gradient-to-b from-white to-gray-100 py-16 md:py-24">
+        <div className="container-custom grid items-center gap-12 lg:grid-cols-2">
+          <div>
+            <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Digital application solutions</p>
+            <h1 className="mb-6 text-4xl font-bold leading-tight text-shakes-blue-dark md:text-5xl">{content.title}</h1>
+            <p className="mb-8 text-lg leading-relaxed text-gray-600">{content.intro}</p>
+            <div className="flex flex-wrap gap-4">
+              <Link to="/contact" className="btn-primary inline-flex items-center gap-2">Discuss your project <ArrowRight className="h-5 w-5" /></Link>
+              <Link to="/services" className="btn-outline">Explore all services</Link>
+            </div>
+          </div>
+          <img src={content.image} alt={content.imageAlt} className="h-[300px] w-full rounded-2xl object-cover shadow-xl md:h-[400px]" />
+        </div>
+      </section>
+      <section className="py-16 md:py-20">
+        <div className="container-custom grid gap-12 lg:grid-cols-2">
+          <div>
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Start with the need</p>
+            <h2 className="mb-5 text-3xl font-bold text-shakes-blue-dark">A useful fit for the work you need to do</h2>
+            <p className="leading-relaxed text-gray-600">We work with African organizations, businesses, and companies to understand the people, context, and intended outcome before recommending a digital approach. Technology can support important work, but lasting development also depends on the people and systems around it.</p>
+            <ul className="mt-7 space-y-4">
+              {content.useCases.map((item) => <li key={item} className="flex gap-3 text-gray-700"><Check className="mt-1 h-5 w-5 shrink-0 text-shakes-teal" /><span>{item}</span></li>)}
+            </ul>
+          </div>
+          <div className="rounded-2xl bg-gray-50 p-8 md:p-10">
+            <h2 className="mb-5 text-2xl font-bold text-shakes-blue-dark">Options shaped around your project</h2>
+            <p className="mb-6 leading-relaxed text-gray-600">The right scope depends on your goals and users. A project may include some of these capabilities where they fit:</p>
+            <ul className="space-y-3">
+              {content.options.map((item) => <li key={item} className="rounded-lg border border-gray-200 bg-white px-4 py-3 text-gray-700">{item}</li>)}
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section className="bg-shakes-blue-dark py-16 text-white">
+        <div className="container-custom flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div><h2 className="text-3xl font-bold">Have a need in mind, or an idea taking shape?</h2><p className="mt-3 max-w-2xl leading-relaxed text-blue-100">Tell us what you are working toward. We can discuss whether a digital application solution is a suitable next step.</p></div>
+          <Link to="/contact" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-shakes-teal px-6 py-4 font-semibold text-white hover:bg-shakes-teal-dark">Share your project idea <ArrowRight className="h-5 w-5" /></Link>
+        </div>
+      </section>
+    </main>
+    <Footer />
+  </div>
+);
+
+type IndustryPageContent = {
+  title: string;
+  intro: string;
+  need: string;
+  examples: string[];
+  image: string;
+  imageAlt: string;
+  sector: string;
+};
+
+export const IndustryLandingPage: React.FC<{ content: IndustryPageContent }> = ({ content }) => {
+  const projects = workProjects.filter((project) => project.sector === content.sector);
+  return (
+    <div className="min-h-screen flex flex-col bg-white">
+      <Helmet><title>{content.title} | Shakes Digital</title><meta name="description" content={content.intro} /></Helmet>
+      <Navbar />
+      <main className="flex-grow">
+        <section className="bg-gradient-to-b from-white to-gray-100 py-16 md:py-24">
+          <div className="container-custom grid items-center gap-12 lg:grid-cols-2">
+            <div><p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Digital solutions for sector needs</p><h1 className="mb-6 text-4xl font-bold leading-tight text-shakes-blue-dark md:text-5xl">{content.title}</h1><p className="mb-8 text-lg leading-relaxed text-gray-600">{content.intro}</p><Link to="/contact" className="btn-primary inline-flex items-center gap-2">Discuss a challenge <ArrowRight className="h-5 w-5" /></Link></div>
+            <img src={content.image} alt={content.imageAlt} className="h-[300px] w-full rounded-2xl object-cover shadow-xl md:h-[400px]" />
+          </div>
+        </section>
+        <section className="py-16 md:py-20"><div className="container-custom grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+          <div><p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Understand the context</p><h2 className="mb-5 text-3xl font-bold text-shakes-blue-dark">Technology should fit the people and the purpose</h2><p className="leading-relaxed text-gray-600">{content.need}</p><p className="mt-4 leading-relaxed text-gray-600">A digital tool may support part of that work. It cannot replace the expertise, relationships, services, or wider conditions that shape outcomes.</p></div>
+          <div className="rounded-2xl bg-gray-50 p-8 md:p-10"><h2 className="mb-5 text-2xl font-bold text-shakes-blue-dark">Possible digital applications</h2><p className="mb-6 leading-relaxed text-gray-600">Depending on the challenge, a project may call for one or more of these:</p><ul className="space-y-3">{content.examples.map((item) => <li key={item} className="rounded-lg border border-gray-200 bg-white px-4 py-3 text-gray-700">{item}</li>)}</ul></div>
+        </div></section>
+        {projects.length > 0 && <section className="bg-gray-50 py-16"><div className="container-custom"><p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Selected work</p><h2 className="mb-8 text-3xl font-bold text-shakes-blue-dark">Related projects</h2><div className="grid gap-6 md:grid-cols-2">{projects.map((project) => <Link key={project.slug} to={`/our-work/${project.slug}`} className="group overflow-hidden rounded-2xl border border-gray-200 bg-white transition hover:-translate-y-1 hover:shadow-lg"><img src={project.image} alt={project.alt} className="h-56 w-full object-cover object-top" /><div className="p-6"><p className="text-sm font-semibold text-shakes-teal">{project.category}</p><h3 className="mt-2 text-xl font-bold text-shakes-blue-dark">{project.name}</h3><p className="mt-3 leading-relaxed text-gray-600">{project.summary}</p><span className="mt-5 inline-flex items-center gap-2 font-semibold text-shakes-blue-dark group-hover:text-shakes-teal">Read project story <ArrowRight className="h-4 w-4" /></span></div></Link>)}</div></div></section>}
+        <section className="bg-shakes-blue-dark py-16 text-white"><div className="container-custom flex flex-col gap-6 md:flex-row md:items-center md:justify-between"><div><h2 className="text-3xl font-bold">Working on a challenge in {content.sector}?</h2><p className="mt-3 max-w-2xl leading-relaxed text-blue-100">Share the need and the people it affects. We can explore whether a locally relevant digital solution could support the work.</p></div><Link to="/contact" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-shakes-teal px-6 py-4 font-semibold text-white hover:bg-shakes-teal-dark">Talk with Shakes Digital <ArrowRight className="h-5 w-5" /></Link></div></section>
+      </main>
+      <Footer />
+    </div>
+  );
+};

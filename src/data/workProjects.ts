@@ -21,10 +21,10 @@ export const workProjects: WorkProject[] = [
     image: "/work/shakes-travel.png",
     alt: "Screenshot of the Shakes Travel homepage featuring Uganda safari journeys",
     url: "https://shakestravel.com/",
-    summary: "A welcoming digital front door for safari journeys and adventure experiences across Uganda.",
-    challenge: "Travelers need a clear way to understand Uganda's destinations, compare experiences, and begin planning with a local team.",
-    solution: "We shaped a visual travel experience around Uganda's wildlife, landscapes, and community encounters, with clear paths into journeys, destinations, and trip planning.",
-    details: ["Destination and safari discovery", "Travel planning calls to action", "Environmental stewardship story"]
+    summary: "A travel website introducing safari journeys and adventure experiences across Uganda.",
+    challenge: "The public website brings destinations and safari experiences into one place for visitors exploring a Uganda trip.",
+    solution: "The site presents journeys, destinations, and ways to begin a travel enquiry.",
+    details: ["Destination and safari information", "Trip planning enquiry paths", "Travel and conservation content"]
   },
   {
     slug: "engatuny-tours-and-travel",
@@ -34,10 +34,10 @@ export const workProjects: WorkProject[] = [
     image: "/work/engatuny.png",
     alt: "Screenshot of the Engatuny Tours and Travel homepage with Uganda highlands in the background",
     url: "https://engatunytoursandtravel.com/",
-    summary: "A lion-hearted Uganda travel brand brought to life through local stories, journeys, and practical trip planning.",
-    challenge: "Engatuny needed a distinctive online presence that could express its Karamoja roots while helping travelers explore and enquire about tours.",
-    solution: "We built a story-led travel website with featured itineraries, clear enquiry routes, and space for the cultural identity behind the brand.",
-    details: ["Tour and destination discovery", "Story-led brand experience", "Direct journey enquiries"]
+    summary: "A travel website presenting tours, destinations, and the identity of the Engatuny brand.",
+    challenge: "The public site gives visitors a place to explore tours and learn more about Engatuny's travel offer.",
+    solution: "The experience combines travel information, brand storytelling, and enquiry routes.",
+    details: ["Tour and destination information", "Brand and travel stories", "Tour enquiry paths"]
   },
   {
     slug: "jackfruit-safaris-uganda",
@@ -47,10 +47,10 @@ export const workProjects: WorkProject[] = [
     image: "/work/jackfruit-safaris.png",
     alt: "Screenshot of the Jackfruit Safaris Uganda homepage and safari planning call to action",
     url: "https://jackfruitsafarisuganda.com/",
-    summary: "A locally guided safari experience made easier to explore, compare, and plan online.",
-    challenge: "Safari guests need confidence in the operator, a useful view of routes and experiences, and a simple way to start a conversation.",
-    solution: "We created a content-rich website that brings itineraries, local expertise, reviews, and quote requests together in one journey.",
-    details: ["Safari itinerary browsing", "Local expertise and traveler stories", "Quote and planning pathways"]
+    summary: "A safari website presenting Uganda itineraries and ways to enquire about a trip.",
+    challenge: "The public website introduces safari options and helps visitors find information for planning a journey.",
+    solution: "The site brings itineraries, travel information, and enquiry routes together.",
+    details: ["Safari itinerary information", "Travel and destination content", "Trip enquiry paths"]
   },
   {
     slug: "trek-africa-guide",
@@ -60,10 +60,10 @@ export const workProjects: WorkProject[] = [
     image: "/work/trek-africa-guide.png",
     alt: "Screenshot of Trek Africa Guide's homepage with its Explore Africa with context headline",
     url: "https://trekafricaguide.com/",
-    summary: "An independent travel catalogue and planning companion for discovering destinations, attractions, activities, and stays across Africa.",
-    challenge: "Travelers need a clearer way to explore African destinations and compare the places and experiences that could shape a route.",
-    solution: "We brought regional and country guides, attractions, activities, accommodation, and practical travel insights into one discovery experience, with clear paths onward to booking partners.",
-    details: ["Destination and regional guides", "Attraction, activity, and stay discovery", "Travel insights for informed trip planning"]
+    summary: "A travel guide website for exploring destinations, attractions, activities, and stays across Africa.",
+    challenge: "The public site organizes travel information that visitors can use while exploring destinations and experiences.",
+    solution: "The guide brings regional information, places to visit, accommodation, and travel insights into one discovery experience.",
+    details: ["Destination and regional guides", "Attraction, activity, and stay information", "Practical travel insights"]
   },
   {
     slug: "foscod",
@@ -73,10 +73,10 @@ export const workProjects: WorkProject[] = [
     image: "/work/foscod.png",
     alt: "Screenshot of FOSCOD's homepage showing community-led clean energy work in Uganda",
     url: "https://foscod.org/",
-    summary: "A community-centered digital presence for clean energy, livelihoods, learning, and sustainable development work.",
-    challenge: "A development organization needs to make its community priorities and ways to participate clear to learners, partners, and supporters.",
-    solution: "We organized FOSCOD's programs, impact information, and participation pathways around its locally led work in Buikwe District and beyond.",
-    details: ["Community program pathways", "Verified impact information", "Volunteer, learning, and partnership routes"]
+    summary: "A website presenting FOSCOD's community development programs and ways to learn about its work.",
+    challenge: "The public site introduces FOSCOD's programs and provides information for people interested in its work.",
+    solution: "The website organizes program information and participation pathways in one place.",
+    details: ["Program information", "Learning and participation routes", "Organization and contact details"]
   },
   {
     slug: "market-mi",
@@ -86,9 +86,9 @@ export const workProjects: WorkProject[] = [
     image: "/work/market-mi.png",
     alt: "Screenshot of Market MI, a focused marketing workspace for business growth",
     url: "https://marketmi.online/",
-    summary: "A focused marketing workspace that helps businesses connect research, strategy, content, leads, and outreach.",
-    challenge: "Small businesses often manage marketing research, planning, campaigns, and follow-up in disconnected places.",
-    solution: "Market MI brings those marketing activities into a workspace guided by a business profile, so useful work can stay connected to the audience and goals.",
+    summary: "A marketing workspace bringing research, strategy, content, leads, and outreach into one product.",
+    challenge: "The application provides a connected workspace for common marketing planning and execution tasks.",
+    solution: "Market MI organizes research, planning, content, and outreach around a business profile and its goals.",
     details: ["Market research and strategy", "Campaigns and content creation", "Lead research and outreach"]
   }
 ];

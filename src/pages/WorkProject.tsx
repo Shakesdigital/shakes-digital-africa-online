@@ -36,11 +36,11 @@ const WorkProjectPage: React.FC = () => {
         </section>
         <section className="py-16 sm:py-20">
           <div className="container-custom grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-            <div><p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">The work behind the screen</p><h2 className="text-3xl font-bold text-shakes-blue-dark">A digital experience grounded in its purpose</h2><p className="mt-5 leading-relaxed text-slate-600">We treat technology as a way to make a useful service easier to find, understand, and act on. The shape of the work follows the audience and the goal.</p></div>
+            <div><p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Project overview</p><h2 className="text-3xl font-bold text-shakes-blue-dark">A public digital experience for its audience</h2><p className="mt-5 leading-relaxed text-slate-600">The notes below describe the public website or application and the information it brings together. They do not make claims about business or community outcomes.</p></div>
             <div className="space-y-8">
-              <div className="border-b border-slate-200 pb-7"><h3 className="mb-3 text-xl font-bold text-shakes-blue-dark">The need</h3><p className="leading-relaxed text-slate-600">{project.challenge}</p></div>
-              <div className="border-b border-slate-200 pb-7"><h3 className="mb-3 text-xl font-bold text-shakes-blue-dark">What we shaped</h3><p className="leading-relaxed text-slate-600">{project.solution}</p></div>
-              <div><h3 className="mb-4 text-xl font-bold text-shakes-blue-dark">What the experience brings together</h3><ul className="grid gap-3 sm:grid-cols-2">{project.details.map((detail) => <li key={detail} className="rounded-xl bg-slate-50 px-4 py-4 font-medium text-slate-700">{detail}</li>)}</ul></div>
+              <div className="border-b border-slate-200 pb-7"><h3 className="mb-3 text-xl font-bold text-shakes-blue-dark">Project focus</h3><p className="leading-relaxed text-slate-600">{project.challenge}</p></div>
+              <div className="border-b border-slate-200 pb-7"><h3 className="mb-3 text-xl font-bold text-shakes-blue-dark">The public experience</h3><p className="leading-relaxed text-slate-600">{project.solution}</p></div>
+              <div><h3 className="mb-4 text-xl font-bold text-shakes-blue-dark">What visitors can explore</h3><ul className="grid gap-3 sm:grid-cols-2">{project.details.map((detail) => <li key={detail} className="rounded-xl bg-slate-50 px-4 py-4 font-medium text-slate-700">{detail}</li>)}</ul></div>
             </div>
           </div>
         </section>

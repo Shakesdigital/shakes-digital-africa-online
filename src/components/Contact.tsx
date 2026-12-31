@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -196,13 +196,6 @@ const Contact: React.FC = () => {
                     <p className="font-medium text-shakes-teal">Phone</p>
                     <p className="text-gray-600">+256-705-718-590</p>
                   </div>
-                  <div>
-                    <p className="font-medium text-shakes-teal">Social Links</p>
-                    <div className="flex gap-4 mt-2">
-                      <a href="#" className="text-shakes-blue hover:text-shakes-teal transition-colors">LinkedIn</a>
-                      <a href="#" className="text-shakes-blue hover:text-shakes-teal transition-colors">X</a>
-                    </div>
-                  </div>
                 </div>
               </div>
 
@@ -211,7 +204,7 @@ const Contact: React.FC = () => {
                 <div className="space-y-4">
                   <div>
                     <h4 className="font-semibold text-shakes-teal mb-2">How do we collaborate on projects?</h4>
-                    <p className="text-gray-600 text-sm">We follow an objective-driven approach: Research, Implementation, Partnerships, Resource Mobilization, and Evaluation to ensure measurable business results.</p>
+                    <p className="text-gray-600 text-sm">The right service depends on the challenge, intended users, and context. Share what you are working on and we can discuss a suitable digital application or service.</p>
                   </div>
                   <div>
                     <h4 className="font-semibold text-shakes-teal mb-2">Which service fits my industry?</h4>

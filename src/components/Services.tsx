@@ -42,7 +42,7 @@ const Services: React.FC = () => {
     {
       title: "Custom Software Development",
       description:
-        "Tailored software systems for businesses and organizations that need workflow automation, portals, dashboards, integrations, and operational tools built around their exact processes.",
+        "Custom software can support specific workflows, services, or information needs when standard tools do not fit. Projects may include systems, dashboards, portals, automation, or integrations, depending on scope.",
       features: [
         "Business management systems",
         "Client and staff portals",
@@ -58,7 +58,7 @@ const Services: React.FC = () => {
     {
       title: "Website Development",
       description:
-        "Fast, mobile-responsive websites that help African businesses establish a strong digital presence, win trust, generate leads, sell online, and communicate clearly.",
+        "Business websites, e-commerce platforms, landing pages, and content-managed websites shaped around the people you want to reach and the next step you want them to take.",
       features: [
         "Business and corporate websites",
         "E-commerce platforms with local payment integration",
@@ -74,7 +74,7 @@ const Services: React.FC = () => {
     {
       title: "Mobile Application Development",
       description:
-        "Native and cross-platform mobile apps engineered for Africa's mobile-first economy, with offline capabilities, mobile payment integration, and lightweight performance.",
+        "Mobile applications designed around a defined user need. Offline support, payment links, notifications, or other features can be considered where relevant to the project.",
       features: [
         "Native iOS and Android apps",
         "Cross-platform mobile applications",
@@ -98,7 +98,7 @@ const Services: React.FC = () => {
             Digital application solutions are the core of our work: purposeful software, websites, and mobile apps built around a real need. We can extend that work with AI, automation, system integration, and digital advisory when the challenge calls for it.
           </p>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">
-            We work with businesses, community organizations, and development partners on social, economic, and environmental challenges across Africa.
+            We work with African organizations, businesses, and companies on locally relevant needs connected to social, economic, and environmental development.
           </p>
         </div>
 

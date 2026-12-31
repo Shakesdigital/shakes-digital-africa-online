@@ -75,7 +75,7 @@ const Footer: React.FC = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">About Us</h3>
             <p className="text-gray-300 mb-4">
-              Shakes Digital builds digital application solutions for African businesses, communities, and development organizations. We bring together software, AI, automation, and digital services to support inclusive growth and practical development outcomes.
+              Shakes Digital builds locally relevant digital solutions for African organizations and businesses working on social, economic, and environmental challenges. Our core work includes software, websites, e-commerce, and mobile applications.
             </p>
             <form onSubmit={handleSubscribe} className="space-y-2">
               <Input

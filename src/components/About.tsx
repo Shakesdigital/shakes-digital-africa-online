@@ -11,7 +11,7 @@ const About: React.FC = () => {
               <div className="absolute -top-4 -left-4 w-24 h-24 bg-shakes-blue/20 rounded-full z-0"></div>
               <img
                 src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&q=80&w=800"
-                alt="Shakes Digital Team building custom software, websites, and mobile apps"
+                alt="People collaborating around a digital screen"
                 className="rounded-lg shadow-xl relative z-10"
               />
               <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-shakes-teal/20 rounded-full z-0"></div>
@@ -32,14 +32,14 @@ const About: React.FC = () => {
                   "How can digital applications help communities and enterprises respond to the social, economic, and environmental challenges that hold back their growth?"
                 </p>
                 <p className="text-gray-600 mb-4">
-                  That question inspired Shakes Digital. Our core is building digital application solutions: software, websites, and mobile apps designed to solve a defined problem. We also see room to bring in AI, automation, integrations, and digital advisory when they make the solution more useful. The measure is practical progress: better services, stronger livelihoods, more inclusive growth, and responsible care for the environment.
+                  That question inspired Shakes Digital. Our core is building digital application solutions: software, websites, e-commerce, and mobile apps designed around a defined need. We can also consider AI, automation, integrations, and digital advisory when they fit the project. These tools can support an organization's work, while lasting change depends on people, services, and wider conditions too.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl font-bold mb-3 text-shakes-teal">Our Mission</h3>
                 <p className="text-gray-600">
-                  We design and deliver digital application solutions that help businesses, public-interest organizations, and communities address specific challenges. We stay grounded in useful software and applications while drawing on wider digital and AI capabilities where they can improve access, livelihoods, service delivery, environmental outcomes, and pathways out of poverty.
+                  We help African organizations, businesses, and companies address social, economic, and environmental challenges in their communities. We design and build locally relevant digital applications and solutions, and develop new ideas where existing options do not meet a need.
                 </p>
               </div>
 
@@ -65,21 +65,21 @@ const About: React.FC = () => {
                     <div className="w-2 h-2 bg-shakes-teal rounded-full mt-2 flex-shrink-0"></div>
                     <div>
                       <h4 className="font-semibold text-shakes-blue-dark mb-1">Strategic Partnerships</h4>
-                      <p className="text-gray-600 text-sm">Partner with local and international organizations to expand the reach and impact of our software, website, and mobile app solutions across African markets.</p>
+                    <p className="text-gray-600 text-sm">Work with organizations and businesses to shape digital products around their users, goals, and local context.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-shakes-teal rounded-full mt-2 flex-shrink-0"></div>
                     <div>
                       <h4 className="font-semibold text-shakes-blue-dark mb-1">Digital Inclusion</h4>
-                      <p className="text-gray-600 text-sm">Build software, websites, and mobile apps that are accessible, user-friendly, and designed to bridge the digital divide for African communities and businesses.</p>
+                    <p className="text-gray-600 text-sm">Consider usability, accessibility, devices, and connectivity as part of a project's requirements.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-shakes-teal rounded-full mt-2 flex-shrink-0"></div>
                     <div>
-                      <h4 className="font-semibold text-shakes-blue-dark mb-1">Measurable Impact</h4>
-                      <p className="text-gray-600 text-sm">Continuously monitor and evaluate the business impact of our software, websites, and mobile apps, optimizing for scalability and real-world results across diverse African populations.</p>
+                      <h4 className="font-semibold text-shakes-blue-dark mb-1">Purposeful Use</h4>
+                      <p className="text-gray-600 text-sm">Keep the intended users and the task a digital product is meant to support in view.</p>
                     </div>
                   </div>
                 </div>
@@ -99,7 +99,7 @@ const About: React.FC = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-shakes-blue-dark mb-1">Impact-Driven</h4>
-                    <p className="text-gray-600 text-sm">Every website and app we build is designed with measurable business and development impact in mind.</p>
+                    <p className="text-gray-600 text-sm">We connect technology to a defined need and describe intended benefits carefully.</p>
                   </div>
                   <div>
                     <h4 className="font-semibold text-shakes-blue-dark mb-1">Collaboration</h4>

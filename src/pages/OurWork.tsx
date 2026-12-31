@@ -12,7 +12,7 @@ const OurWork: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      <Helmet><title>Our Work | Shakes Digital</title><meta name="description" content="Explore websites and digital application solutions built by Shakes Digital for tourism, community development, and growing businesses across Uganda." /></Helmet>
+      <Helmet><title>Our Work | Shakes Digital</title><meta name="description" content="Explore selected websites and digital applications by Shakes Digital across tourism, community development, and business." /></Helmet>
       <Navbar />
       <main>
         <section className="relative isolate overflow-hidden bg-shakes-blue-dark py-20 text-white sm:py-28">
@@ -22,11 +22,11 @@ const OurWork: React.FC = () => {
             <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
               <div>
                 <h1 className="max-w-4xl text-4xl font-bold leading-[1.08] sm:text-6xl">Digital experiences with a job to do.</h1>
-                <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-200 sm:text-xl">We build websites and digital applications around real needs: helping travelers plan, communities connect, and businesses move their work forward.</p>
+                <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-200 sm:text-xl">Explore websites and digital applications for travel, community development, and business. Each project has its own audience, purpose, and public experience.</p>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm">
-                <p className="text-sm font-semibold uppercase tracking-[0.14em] text-teal-200">The thread through every project</p>
-                <p className="mt-3 text-lg leading-relaxed text-white">Start with people and context. Choose the right digital tool. Make the next useful step easy to take.</p>
+                <p className="text-sm font-semibold uppercase tracking-[0.14em] text-teal-200">Explore the work</p>
+                <p className="mt-3 text-lg leading-relaxed text-white">Read a short overview or visit each independent website to explore its public pages.</p>
                 <a href="#projects" className="mt-5 inline-flex items-center gap-2 font-semibold text-white hover:text-teal-200">Browse projects <ArrowRight className="h-4 w-4" /></a>
               </div>
             </div>
@@ -39,7 +39,7 @@ const OurWork: React.FC = () => {
               <div className="max-w-2xl">
                 <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Work by sector</p>
                 <h2 className="text-3xl font-bold text-shakes-blue-dark sm:text-4xl">A closer look at what we have built</h2>
-                <p className="mt-4 text-lg text-slate-600">Every project below is live. Open its story to see the thinking behind it, or visit the independent website directly.</p>
+                <p className="mt-4 text-lg text-slate-600">Open a project overview or visit its independent website to see its public pages and features.</p>
               </div>
               <span className="rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-600">{workProjects.length} live projects</span>
             </div>
@@ -62,8 +62,8 @@ const OurWork: React.FC = () => {
               <div className="absolute -right-4 -top-8 h-40 w-40 rounded-full border border-teal-300/20" aria-hidden="true" />
               <div className="relative max-w-3xl">
                 <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-teal-200">Your idea belongs here</p>
-                <h2 className="text-3xl font-bold leading-tight sm:text-5xl">Have a challenge worth solving?</h2>
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200">Bring us the problem, the people it affects, and where you want to go. We will help shape a digital application solution that makes the next step feel possible.</p>
+                <h2 className="text-3xl font-bold leading-tight sm:text-5xl">Have a challenge you want to address?</h2>
+                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200">Share a challenge or early project idea. We can discuss whether a website, software, mobile application, or another digital approach may fit.</p>
                 <Link to="/contact" className="mt-8 inline-flex items-center gap-2 rounded-lg bg-shakes-orange px-6 py-4 font-bold text-white shadow-lg transition hover:bg-orange-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Start a project <ArrowUpRight className="h-5 w-5" /></Link>
               </div>
             </div>

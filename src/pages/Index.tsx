@@ -13,23 +13,23 @@ const Index: React.FC = () => {
   const faqs = [
     {
       question: "What digital application solutions does Shakes Digital offer?",
-      answer: "Our core work is custom software, websites, and mobile applications designed to solve specific problems. Depending on the need, a project can also include AI-enabled tools, automation, system integration, or digital advisory. We work with businesses, communities, and development organizations across Africa."
+      answer: "We design and build custom software, business websites, e-commerce platforms, and mobile applications. AI-enabled tools, automation, integrations, or digital advisory may also be considered when they suit the need."
     },
     {
       question: "How does Shakes Digital keep technology focused on community needs?",
-      answer: "We begin with the people, local conditions, and the challenge. Then we choose an appropriate digital application or service, shape it for real-world use, and aim for practical outcomes such as better access, stronger livelihoods, inclusive economic growth, and environmental care."
+      answer: "We aim to understand the people, context, and challenge before recommending an approach. A digital solution can support an organization’s work, but outcomes also depend on the people, services, and wider conditions around it."
     },
     {
       question: "How does Shakes Digital approach website development for African businesses?",
-      answer: "Our website development process starts by understanding the people, goals, and conditions around your project. We build fast-loading, mobile-responsive websites suited to African connectivity realities, whether you need an online shop, a community resource, or a clear digital home for your organization."
+      answer: "We build business and organization websites, landing pages, e-commerce platforms, and content-managed websites. Scope and features depend on your audience, goals, and project needs."
     },
     {
       question: "What kind of mobile apps does Shakes Digital build for African markets?",
-      answer: "We build mobile applications specifically engineered for African markets ,  including business management apps, customer engagement platforms, mobile commerce solutions, field data collection tools, and community engagement apps. Key features include offline functionality for areas with limited connectivity, integration with African mobile payment systems like M-Pesa and MTN Mobile Money, and lightweight designs optimized for devices common across Africa."
+      answer: "Mobile applications can support a defined user or service need. A project may include offline use, payment connections, notifications, or field data features when those capabilities are relevant."
     },
     {
-      question: "Which industries does Shakes Digital serve with website and mobile app solutions?",
-      answer: "Shakes Digital serves 7 key African industries with website and mobile app solutions: (1) Healthcare ,  patient portals and telemedicine apps, (2) Education ,  learning platforms and student management systems, (3) Agriculture ,  farm management and supply chain apps, (4) Fintech ,  digital wallets and payment platforms, (5) Tourism ,  booking websites and travel apps, (6) Non-Profits ,  impact tracking portals and donor management apps, (7) SMEs ,  business websites and e-commerce mobile apps."
+      question: "Who does Shakes Digital work with?",
+      answer: "We work with African organizations, businesses, and companies. The right digital solution depends on the need, intended users, and context of each project."
     }
   ];
 
@@ -37,8 +37,8 @@ const Index: React.FC = () => {
     <div className="min-h-screen flex flex-col">
       <SEOSchema
         type="Organization"
-        title="We Build Digital Application Solutions to Solve Africa's Real-World Development Challenges | Shakes Digital"
-        description="Shakes Digital builds purposeful software, websites, and mobile applications, with AI, automation, integrations, and digital advisory where they help solve social, economic, and environmental challenges."
+        title="Digital Application Solutions for African Development | Shakes Digital"
+        description="Shakes Digital helps African organizations and businesses address social, economic, and environmental challenges with locally relevant software, websites, e-commerce, and mobile applications."
         url="https://shakesdigital.com/"
         image="https://shakesdigital.com/hero-mobile-app.png"
         faq={faqs}
@@ -71,7 +71,7 @@ const Index: React.FC = () => {
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-shakes-blue-dark mb-3 text-center">Custom Software Development</h3>
                   <p className="text-gray-600 text-sm text-center mb-4">
-                    Business systems, dashboards, portals, workflow automation, and integrations built around the exact way your organization operates and grows.
+                    Custom software may support operational workflows, information access, or service delivery. Project scope follows the needs and intended users.
                   </p>
                   <a href="/services/custom-software" className="btn-outline w-full text-center block">Learn More</a>
                 </div>
@@ -86,7 +86,7 @@ const Index: React.FC = () => {
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-shakes-blue-dark mb-3 text-center">Website Development</h3>
                   <p className="text-gray-600 text-sm text-center mb-4">
-                    From business websites and e-commerce platforms to landing pages and content-managed sites, we build fast web experiences that help African businesses establish trust, acquire customers, and drive revenue.
+                    From business websites and e-commerce platforms to landing pages and content-managed sites, we create digital experiences around your audience, information, and business goals.
                   </p>
                   <a href="/services/web-development" className="btn-outline w-full text-center block">Learn More</a>
                 </div>
@@ -101,7 +101,7 @@ const Index: React.FC = () => {
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-shakes-blue-dark mb-3 text-center">Mobile App Development</h3>
                   <p className="text-gray-600 text-sm text-center mb-4">
-                    Native and cross-platform mobile apps with offline capabilities, mobile payment integration, and analytics, engineered for Africa's mobile-first economy to help businesses engage customers and scale operations.
+                    Mobile applications designed around a defined user or service need. Offline access, payment connections, and analytics may be considered when relevant.
                   </p>
                   <a href="/services/mobile-app-development" className="btn-outline w-full text-center block">Learn More</a>
                 </div>
@@ -114,24 +114,24 @@ const Index: React.FC = () => {
                 <div className="w-20 h-20 bg-shakes-teal/20 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Search className="w-10 h-10 text-shakes-teal" />
                 </div>
-                <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Research-Driven Development</h4>
-                <p className="text-gray-600">We study the challenge, user needs, and local context so the application or service fits the people it is meant to help.</p>
+                <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Start with the Need</h4>
+                <p className="text-gray-600">The intended users, local context, and challenge can help shape which digital approach is suitable.</p>
               </div>
 
               <div className="text-center">
                 <div className="w-20 h-20 bg-shakes-blue/20 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="w-10 h-10 text-shakes-blue" />
                 </div>
-                <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Built for African Users</h4>
-                <p className="text-gray-600">Every software platform, website, and mobile app we create is optimized for African connectivity, devices, and user behaviors</p>
+                <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Locally Relevant by Design</h4>
+                <p className="text-gray-600">Applications and services should reflect their audience, context, and practical conditions.</p>
               </div>
 
               <div className="text-center">
                 <div className="w-20 h-20 bg-shakes-blue-light/20 rounded-full flex items-center justify-center mx-auto mb-4">
                   <BarChart className="w-10 h-10 text-shakes-blue-light" />
                 </div>
-                <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Measurable Business Impact</h4>
-                <p className="text-gray-600">Our digital products are designed to deliver real results: more customers, increased revenue, and improved efficiency</p>
+                <h4 className="text-xl font-bold text-shakes-blue-dark mb-2">Technology in a Wider Effort</h4>
+                <p className="text-gray-600">Digital tools can support an organization’s work. Lasting development depends on people, services, and wider conditions too.</p>
               </div>
             </div>
 
@@ -140,7 +140,7 @@ const Index: React.FC = () => {
               <div>
                 <h3 className="text-2xl font-bold text-shakes-blue-dark mb-6">Digital Tools for Inclusive, Sustainable Progress</h3>
                 <p className="text-lg text-gray-600 mb-8">
-                  From helping a Kampala retailer launch their first e-commerce website to building a custom operations dashboard or a mobile app that connects rural farmers to urban markets, we partner with African businesses to understand their challenges and build the digital products that solve them. Every software platform, website, and mobile app we create is a tool for growth, impact, and economic transformation.
+                  Our work spans travel websites, a community development organization website, and a marketing application. Each project has a different audience and purpose. We bring that same focus on context to new software, websites, e-commerce platforms, and mobile applications.
                 </p>
                 <a href="/about-us" className="btn-primary inline-flex items-center gap-2">
                   Learn More <ArrowRight className="h-5 w-5" />
@@ -149,7 +149,7 @@ const Index: React.FC = () => {
               <div>
                 <img
                   src="/farmer-2.png"
-                  alt="African entrepreneur using mobile technology for business growth"
+                  alt="Entrepreneur using a mobile device"
                   className="rounded-lg shadow-xl w-full object-cover"
                 />
               </div>

@@ -10,10 +10,10 @@ const Hero: React.FC = () => {
           <div className="animate-fade-in">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-shakes-blue-dark mb-6">
               We Build Digital Application Solutions
-              <span className="text-shakes-teal"> to Solve Africa's Real-World Development Challenges</span>
+              <span className="text-shakes-teal"> to Support Africa's Real-World Development Work</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-xl">
-              We create practical digital application solutions for businesses, communities, and development organizations. From custom software and mobile apps to AI-enabled tools, automation, and connected systems, our work helps turn local challenges into lasting progress.
+              Shakes Digital helps African organizations, businesses, and companies address social, economic, and environmental challenges in their communities. We design and build locally relevant digital applications and solutions, and develop new ideas where existing options do not meet a need.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="/services" className="btn-primary flex items-center gap-2">
@@ -41,7 +41,7 @@ const Hero: React.FC = () => {
         <div className="text-center mt-16 max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-shakes-blue-dark mb-4">Technology With a Clear Job to Do</h2>
           <p className="text-lg text-gray-700 leading-relaxed">
-            A digital application is one tool; a digital application solution is that tool designed around a specific need. We focus on the second: solutions shaped with the people who will use them, grounded in local realities, and contributing to stronger livelihoods, pathways out of poverty, inclusive growth, and healthier environments.
+            We start with the people, context, and challenge. A digital application can support part of the work, alongside the relationships, services, and wider efforts that contribute to inclusive and sustainable development.
           </p>
         </div>
       </div>

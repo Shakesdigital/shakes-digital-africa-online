@@ -1,263 +1,29 @@
 import React from "react";
+import { Helmet } from "react-helmet-async";
+import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
 
-interface ServiceCardProps {
-  title: string;
-  description: string;
-  benefits: string[];
-  imageUrl: string;
-  ctaText: string;
-  serviceLink: string;
-}
+const services = [
+  { title: "Custom Software Development", image: "/custom-software.png", alt: "Custom software illustration", description: "Purpose-built systems can support specific workflows, services, or information needs when standard tools do not fit.", examples: ["Business systems and dashboards", "Portals and workflow tools", "Integrations or reporting where useful"], link: "/services/custom-software" },
+  { title: "Website Development", image: "/web-development-2.png", alt: "Website design illustration", description: "Websites can help people understand your organization, find useful information, and take a next step.", examples: ["Business websites and landing pages", "Content-managed websites", "E-commerce platforms"], link: "/services/web-development" },
+  { title: "E-commerce Solutions", image: "/SME 12.png", alt: "Small business owner using a digital device", description: "Online stores can help customers browse products and place orders through a digital channel.", examples: ["Product catalogues and order flows", "Payment or delivery connections where suitable", "Inventory or customer tools depending on scope"], link: "/ecommerce-solutions" },
+  { title: "Mobile Applications", image: "/mobile-app.png", alt: "Mobile application on a phone", description: "Mobile applications can support a defined user, service, or field task through a phone or tablet.", examples: ["Android, iOS, or cross-platform apps", "Offline capabilities where needed", "Payments, notifications, or analytics when relevant"], link: "/services/mobile-app-development" },
+];
 
-const ServiceCard: React.FC<ServiceCardProps> = ({
-  title,
-  description,
-  benefits,
-  imageUrl,
-  ctaText,
-  serviceLink,
-}) => {
-  return (
-    <div
-      className="bg-white rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col"
-    >
-      <img src={imageUrl} alt={title} className="w-full h-48 object-cover" />
-      <div className="p-8 flex flex-col flex-grow">
-        <div className="mb-6">
-          <h3 className="text-2xl font-bold mb-3 text-shakes-blue-dark">{title}</h3>
-          <p className="text-gray-600 mb-6">{description}</p>
-        </div>
-        <div className="mb-6 flex-grow">
-          <h4 className="font-bold text-shakes-teal mb-3">What We Build:</h4>
-          <ul className="space-y-2">
-            {benefits.map((benefit, index) => (
-              <li key={index} className="flex items-start">
-                <Check className="mr-2 h-4 w-4 text-shakes-teal mt-1 flex-shrink-0" />
-                <span className="text-gray-600 text-sm">{benefit}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="space-y-3">
-          <Button className="btn-outline w-full" asChild>
-            <Link to={serviceLink}>Learn More</Link>
-          </Button>
-          <Button className="btn-primary w-full" asChild>
-            <Link to="/contact">{ctaText}</Link>
-          </Button>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-const Services: React.FC = () => {
-  const services = [
-    {
-      title: "Custom Software Development",
-      description:
-        "We build tailored business systems, dashboards, portals, workflow tools, and data platforms for African organizations that need more than a standard website or mobile app.",
-      benefits: [
-        "Custom business management systems for operations, sales, inventory, projects, and teams",
-        "Client, partner, and staff portals that centralize service delivery and communication",
-        "CRM, ERP, reporting, and workflow automation tools shaped around your processes",
-        "Data dashboards and analytics platforms for better decision-making and impact tracking",
-        "Integrations with payment platforms, accounting tools, CRMs, APIs, and existing systems",
-        "Secure, scalable web-based software that grows from one branch to multi-country operations",
-      ],
-      imageUrl: "/custom-software.png",
-      ctaText: "Start Your Software Project",
-      serviceLink: "/services/custom-software",
-    },
-    {
-      title: "Website Development",
-      description:
-        "We build fast, mobile-responsive, and high-performing websites tailored for African businesses, from corporate sites and e-commerce platforms to content-rich websites that drive customer acquisition and revenue growth.",
-      benefits: [
-        "Business and corporate websites that establish a strong digital presence across African markets",
-        "E-commerce platforms with local payment integration for cross-border trade",
-        "Landing pages and campaign websites built to convert visitors into leads and customers",
-        "Content management systems that empower African businesses to manage their own digital content",
-        "Website redesign and performance optimization for faster load times on African networks",
-        "SEO-optimized websites to help African businesses rank higher in search results",
-      ],
-      imageUrl: "/web-development-2.png",
-      ctaText: "Start Your Website Project",
-      serviceLink: "/services/web-development",
-    },
-    {
-      title: "Mobile Application Development",
-      description:
-        "We create native and cross-platform mobile applications engineered for Africa's mobile-first economy, with offline capabilities, mobile money integration, and lightweight designs optimized for real-world devices and connectivity.",
-      benefits: [
-        "Native iOS and Android mobile applications built for performance and reliability",
-        "Cross-platform apps with a single codebase to reduce development cost and time-to-market",
-        "Offline-capable architecture for areas with limited or intermittent connectivity",
-        "Mobile payment integration with M-Pesa, MTN MoMo, Airtel Money, and bank APIs",
-        "Field data collection and community engagement apps for development organizations",
-        "Business management apps for inventory, CRM, sales tracking, and real-time analytics",
-      ],
-      imageUrl: "/mobile-app.png",
-      ctaText: "Start Your Mobile App Project",
-      serviceLink: "/services/mobile-app-development",
-    },
-  ];
-
-  return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-grow">
-        <section className="bg-gradient-to-b from-white to-gray-100 pt-24 pb-20">
-          <div className="container-custom">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-              <div>
-                <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-shakes-blue-dark mb-6">
-                  Digital Application Solutions, Built for African Realities
-                </h1>
-                <p className="text-xl text-gray-600 mb-8">
-                  We turn specific challenges into useful digital tools for businesses, communities, and development organizations. Our work centers on custom software, websites, and mobile apps, with AI, automation, integrations, and digital advisory available where they serve the goal.
-                </p>
-              </div>
-              <div>
-                <img
-                  src="/children-learning-2.png"
-                  alt="African team developing software, website, and mobile app solutions"
-                  className="rounded-lg shadow-xl w-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20">
-          <div className="container-custom">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Three Core Application Services, One Wider Toolkit</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Custom software, websites, and mobile applications are practical ways to solve defined problems. They sit within a broader digital and AI toolkit that can support better services, inclusive livelihoods, local enterprise, and environmental stewardship.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-              {services.map((service, index) => (
-                <ServiceCard key={index} {...service} />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 bg-gray-50">
-          <div className="container-custom">
-            <div className="max-w-3xl mx-auto text-center mb-12">
-              <p className="text-sm font-semibold uppercase tracking-widest text-shakes-teal mb-3">A wider digital toolkit</p>
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-5">When the challenge calls for more</h2>
-              <p className="text-lg text-gray-600">
-                Some goals need more than a standalone application. We can bring together digital advisory, AI-enabled workflows, and system integrations around the same practical purpose.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              <article className="bg-white p-7 rounded-lg shadow-sm">
-                <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">AI &amp; Workflow Automation</h3>
-                <p className="text-gray-600">Use AI-assisted tools and automation to reduce repetitive work, organize information, and help teams respond more consistently, with people guiding important decisions.</p>
-              </article>
-              <article className="bg-white p-7 rounded-lg shadow-sm">
-                <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">System Integration</h3>
-                <p className="text-gray-600">Connect applications, payment services, data, and existing systems so information moves more reliably between teams and services.</p>
-              </article>
-              <article className="bg-white p-7 rounded-lg shadow-sm">
-                <h3 className="text-xl font-bold text-shakes-blue-dark mb-3">Digital Advisory</h3>
-                <p className="text-gray-600">Clarify the problem, map the people and processes involved, and choose a realistic digital approach before committing to a build.</p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 bg-gray-50">
-          <div className="container-custom">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Our Development Process</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Every project starts by understanding the people, context, and problem. We then choose an appropriate digital application or service and shape it for real-world use.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
-              {[
-                ["1", "Discovery", "Understand your business challenges, target users, and the African market context"],
-                ["2", "Design", "Create user-centered software, website, and app designs optimized for African users and devices"],
-                ["3", "Development", "Build your digital product using modern technologies, with continuous client feedback"],
-                ["4", "Testing", "Test on African networks, devices, and real-world conditions to ensure reliability"],
-                ["5", "Launch & Support", "Deploy your product and provide ongoing support, updates, and performance optimization"],
-              ].map(([step, title, description], index) => (
-                <div key={title} className="bg-white p-6 rounded-lg shadow-lg text-center">
-                  <div className={`${index % 2 === 0 ? "bg-shakes-teal/20" : "bg-shakes-blue/20"} w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4`}>
-                    <span className={`${index % 2 === 0 ? "text-shakes-teal" : "text-shakes-blue"} text-xl font-bold`}>{step}</span>
-                  </div>
-                  <h4 className="font-bold text-shakes-blue-dark mb-2">{title}</h4>
-                  <p className="text-gray-600 text-sm">{description}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20">
-          <div className="container-custom">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">Why African Businesses Choose Shakes Digital</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8">
-                We keep the focus on useful outcomes: technology should fit people's needs, local conditions, and the change the work is meant to support.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="bg-gray-50 p-8 rounded-lg text-center">
-                <h4 className="text-xl font-bold text-shakes-teal mb-3">Built for African Realities</h4>
-                <p className="text-gray-600">Our software, websites, and apps are optimized for African connectivity, mobile devices, payment systems, and user behaviors.</p>
-              </div>
-
-              <div className="bg-gray-50 p-8 rounded-lg text-center">
-                <h4 className="text-xl font-bold text-shakes-teal mb-3">Focused on Solving Real Problems</h4>
-                <p className="text-gray-600">Every product we build addresses a specific business or development challenge, from customer acquisition and revenue growth to operational efficiency and market expansion.</p>
-              </div>
-
-              <div className="bg-gray-50 p-8 rounded-lg text-center">
-                <h4 className="text-xl font-bold text-shakes-teal mb-3">Scalable Across African Markets</h4>
-                <p className="text-gray-600">Our solutions are designed to grow with your business, from a single location in Uganda to multi-country operations across East Africa and beyond.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 bg-gray-50">
-          <div className="container-custom">
-            <div className="text-center">
-              <h2 className="text-3xl font-bold text-shakes-blue-dark mb-6">
-                Ready to Build Your Software, Website, or Mobile App?
-              </h2>
-              <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-                Let's discuss the challenge you want to solve and whether an application, AI-enabled workflow, integration, or another digital service is the right fit.
-              </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <a href="/contact" className="btn-primary inline-flex items-center gap-2">
-                  Get Started <ArrowRight className="h-5 w-5" />
-                </a>
-                <a href="/industries" className="btn-outline">
-                  View Industries We Serve
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-      <Footer />
-    </div>
-  );
-};
+const Services: React.FC = () => (
+  <div className="min-h-screen flex flex-col bg-white">
+    <Helmet><title>Digital Application Solutions & Services | Shakes Digital</title><meta name="description" content="Explore custom software, website, e-commerce, and mobile application development from Shakes Digital. Project features are shaped around the need." /></Helmet>
+    <Navbar />
+    <main className="flex-grow">
+      <section className="bg-gradient-to-b from-white to-gray-100 py-16 md:py-24"><div className="container-custom grid items-center gap-12 lg:grid-cols-2"><div><p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-shakes-teal">Our services</p><h1 className="mb-6 text-4xl font-bold leading-tight text-shakes-blue-dark md:text-5xl">Digital solutions built around a real need</h1><p className="mb-8 text-lg leading-relaxed text-gray-600">We help African organizations, businesses, and companies explore and build locally relevant digital applications. The work may begin with software, a website, e-commerce, a mobile application, or a new idea where existing options do not fit.</p><Link to="/contact" className="btn-primary inline-flex items-center gap-2">Discuss a challenge <ArrowRight className="h-5 w-5" /></Link></div><img src="/hero-mobile-app.png" alt="Digital application displayed on a mobile device" className="h-[300px] w-full rounded-2xl object-cover shadow-xl md:h-[400px]" /></div></section>
+      <section className="py-16 md:py-20"><div className="container-custom"><div className="mb-10 max-w-3xl"><h2 className="text-3xl font-bold text-shakes-blue-dark">Ways we can help</h2><p className="mt-4 leading-relaxed text-gray-600">Each service is a starting point. Features and integrations depend on the project and are considered only when they support its users and goals.</p></div><div className="grid gap-7 md:grid-cols-2">{services.map((service) => <article key={service.title} className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm"><img src={service.image} alt={service.alt} className="h-56 w-full object-cover" /><div className="p-7"><h3 className="text-2xl font-bold text-shakes-blue-dark">{service.title}</h3><p className="mt-3 leading-relaxed text-gray-600">{service.description}</p><p className="mt-5 text-sm font-bold uppercase tracking-wide text-shakes-teal">Possible project elements</p><ul className="mt-3 space-y-2 text-gray-700">{service.examples.map((item) => <li key={item} className="flex gap-2"><span aria-hidden="true" className="text-shakes-teal">•</span>{item}</li>)}</ul><Link to={service.link} className="mt-6 inline-flex items-center gap-2 font-semibold text-shakes-blue-dark hover:text-shakes-teal">Explore this service <ArrowRight className="h-4 w-4" /></Link></div></article>)}</div></div></section>
+      <section className="bg-shakes-blue-dark py-16 text-white"><div className="container-custom grid gap-10 lg:grid-cols-2"><div><p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-teal-200">Beyond a single application</p><h2 className="text-3xl font-bold">A wider digital toolkit, when it fits</h2><p className="mt-5 leading-relaxed text-blue-100">Some needs may call for AI-enabled tools, workflow automation, system integration, or digital advisory. We consider these as possible parts of a project, rather than default features.</p></div><ul className="grid gap-4 sm:grid-cols-2"><li className="rounded-xl bg-white/10 p-5"><h3 className="font-bold">AI & automation</h3><p className="mt-2 text-sm leading-relaxed text-blue-100">Tools to assist with selected tasks, with people guiding important decisions.</p></li><li className="rounded-xl bg-white/10 p-5"><h3 className="font-bold">System integration</h3><p className="mt-2 text-sm leading-relaxed text-blue-100">Connections between applications or services when they support the workflow.</p></li><li className="rounded-xl bg-white/10 p-5"><h3 className="font-bold">Digital advisory</h3><p className="mt-2 text-sm leading-relaxed text-blue-100">Help exploring whether a digital approach is suitable for the need.</p></li><li className="rounded-xl bg-white/10 p-5"><h3 className="font-bold">New application ideas</h3><p className="mt-2 text-sm leading-relaxed text-blue-100">Exploring a new digital product when existing options do not adequately address the need.</p></li></ul></div></section>
+      <section className="py-16"><div className="container-custom text-center"><h2 className="text-3xl font-bold text-shakes-blue-dark">Still shaping the idea?</h2><p className="mx-auto mt-4 max-w-2xl leading-relaxed text-gray-600">You do not need to arrive with a full specification. Share the challenge and who it affects, and we can discuss a suitable next step.</p><Link to="/contact" className="btn-primary mt-7 inline-flex items-center gap-2">Share your project idea <ArrowRight className="h-5 w-5" /></Link></div></section>
+    </main>
+    <Footer />
+  </div>
+);
 
 export default Services;

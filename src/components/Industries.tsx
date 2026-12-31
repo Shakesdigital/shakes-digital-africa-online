@@ -22,27 +22,27 @@ const Industries: React.FC = () => {
     {
       icon: "/placeholder.svg",
       title: "Agriculture",
-      description: "Custom apps and data systems to optimize farming practices, connect farmers to markets, and enhance food security across rural Africa."
+      description: "Digital tools may help agricultural organizations and businesses manage information, coordinate activities, or connect with audiences, depending on their needs."
     },
     {
       icon: "/placeholder.svg",
       title: "Healthcare",
-      description: "Portals and CRM tools for telemedicine, patient data management, and community health initiatives, addressing access challenges in underserved African regions."
+      description: "Websites, portals, and information systems can support communication or service coordination when they fit the organization and its users."
     },
     {
       icon: "/placeholder.svg",
       title: "Education",
-      description: "E-learning platforms, CMS, and digital literacy programs to bridge educational gaps and empower youth in countries like Tanzania and Rwanda."
+      description: "Websites, content-managed resources, or learning applications may help education providers share information and support specific learning needs."
     },
     {
       icon: "/placeholder.svg",
-      title: "Finance",
-      description: "E-commerce and SEO services for fintech startups, promoting financial inclusion and micro-lending in African economies."
+      title: "Business and commerce",
+      description: "Business websites, e-commerce platforms, and tailored software may help organizations present services and manage customer interactions."
     },
     {
       icon: "/placeholder.svg",
       title: "Environment",
-      description: "Network systems and digital marketing for conservation projects, supporting sustainable resource management and climate resilience across the continent."
+      description: "Digital platforms can help environmental organizations share information, coordinate work, or make relevant resources easier to access."
     }
   ];
 
@@ -52,10 +52,10 @@ const Industries: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="section-title">Industries We Serve</h2>
           <p className="section-subtitle mx-auto">
-            Delivering digital solutions tailored to key African industries for sustainable growth and poverty alleviation.
+            Examples of ways digital applications may support organizations working across different sectors.
           </p>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">
-            Explore how Shakes Digital supports transformation in these vital sectors across Africa.
+            These are possible use cases, not a claim of completed sector projects or guaranteed outcomes. The right scope depends on each organization and its users.
           </p>
         </div>
 
